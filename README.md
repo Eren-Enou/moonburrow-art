@@ -1,6 +1,6 @@
 # Moonburrow artwork
 
-**Wisp development update — December 17:** FP3 and the refined reflection/glow are approved for development. All three registered lantern positions are prepared and statically validated; original Moonwater and FP2 remain unchanged. [Prepared resources, previews and Claude handoff](technical/wisp-three-position-v1/README.md). Application integration, Android testing and final release approval remain separate. The earlier reflection-review hold is satisfied.
+**Wisp development update — December 17:** the developer approved all three lantern positions on Moonwater V2 for development integration. [Current V2 package and Claude handoff](technical/wisp-moonwater-v2/README.md). This supersedes the previous backdrop selection for Where the Lanterns Go. The older technical/wisp-three-position-v1 package, FP2 and original paintings remain unchanged. App/Android and final release acceptance remain separate.
 
 Artwork created, reviewed or packaged in the Moonburrow art production and review chats.
 

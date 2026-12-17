@@ -1,0 +1,172 @@
+{
+  "game_art_commit": "bc2dd433b0e047bbda8dd196b2ce701df678ce3a",
+  "central_branch": "technical/wisp-moonwater-v2",
+  "files": [
+    {
+      "path": "technical/wisp-moonwater-v2/.gitattributes",
+      "sha256": "93699a1108fd9da226b06f84ee12e317f4ea4d2f18a8fd05260443fd1bf2faef"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/README.md",
+      "sha256": "874655a3ae59404b3a041c0103b2f24748dc8d881ea60be86e9e6cbd3a7d79d8"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/glow.png",
+      "sha256": "5a4e03c7a3909cec612de7ecfff42c948559d430583e75c1b265e50e7cbb473d"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/glow.png.import",
+      "sha256": "487ef5a822fe3ca592a9a8375bb894a9f0f0533988612af4a8654786e48741b0"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/lantern.png",
+      "sha256": "b671e9722899d623f5be433a6a7c64e80bd22e670356e53c5af417dd6c686fa0"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/lantern.png.import",
+      "sha256": "5985af5b6350038d236f19f9e418b9f1878509ca8e890395e2f230cc1097073b"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/moonwater.png",
+      "sha256": "98f0b6aff5bad2691c174d064e9c2ac5a03409280fe6a9936524f8e08d2b6c7c"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/moonwater.png.import",
+      "sha256": "ba15c89ebda9d5c683655f63048f152b56323e010016204e697ba9814300de10"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/reflection.png",
+      "sha256": "cf159da03ba2bb59ef930ed35db65d3195bbfa7b33d0db1d7ea3d13a3d00412f"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/reflection.png.import",
+      "sha256": "47a8b934e43de1fbc905a6e5fbdece49411b28375ece297ba5d1bdaa40aaf44a"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/wisp_fp3.png",
+      "sha256": "4767c2771973fbd2b004fb53c9a9a7cdd50c40c68b67507a2f07aead7c7033e3"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/prepared/wisp_fp3.png.import",
+      "sha256": "088257225310fb1165b1f292b576911261feb3e24995bf709ffe313c967ef429"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/CLAUDE_HANDOFF.md",
+      "sha256": "538df4765161b945e1cff907e4f846b26015d25d831c7b8ce8747264824acc07"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/README.md",
+      "sha256": "59b959579eed19f317e9326bf0aae697c99758ce05ce2ac4d68d8e0ca70aaf06"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-centre-363.png",
+      "sha256": "05cd1331eeb4772e5bebd1b57f9ed646fa702dccab02b35ef1e06e745a505d61"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-centre-533.png",
+      "sha256": "35d0741411ac04716c1dd604ccd5151e77f8822f6bdd5d50ef3ed1a92d133830"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-centre.png",
+      "sha256": "db787a5b0128fcd47737ac7f17f3115cfc979703852a4f0f42190cb11610af65"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-left-363.png",
+      "sha256": "836b0f0f9f89b764995bd22b3ebd79fe30e6abed7920ca25a712731b4079036b"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-left-533.png",
+      "sha256": "ec471d301114ba2dbf0657e9b139e2a36021b681e97bc6599cd2f31834398a23"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-left.png",
+      "sha256": "11472db4a2157a80acfc2ad1afbb02c0fc9d686d85e75ca083d81de8b3b7ea38"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-right-363.png",
+      "sha256": "a85c8fd743a46610798816f39500d27d3c05bab36658805f964786d1ff760a2b"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-right-533.png",
+      "sha256": "f2ec73a63f2d5023c71251af4b33fe6773a0eb63035d39ca8dd0e13f5b67634e"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/WISP-V2-right.png",
+      "sha256": "dacb7dcbf81b0c56bbadf850136f8f85ee03722da99382d760cbb55dc8ba63ce"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/approval.json",
+      "sha256": "8a927ab4bcc232f278c006b861a72c7ea12fdced2c0486ad1ac124cd2b645c6a"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/assets.json",
+      "sha256": "b08944eaa0922d8ca4f9bf08002c2cfa3bfb4f00af2846478b4f36d3f9384b6c"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/composites.json",
+      "sha256": "b8a215e48bb54459d9a657b88a67c40c0961f1dd46df9eb566704c815778455b"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/godot-check.json",
+      "sha256": "a3692f46e55c2ade9ea3c9d338604f6c77b0b0e97e6658140ebabb6d7d99a810"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/integration-manifest.json",
+      "sha256": "76bb77a1cdb02bbc653d1b2f9598f0f1084e995cae5deed942f102ac8325d994"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/package-check.json",
+      "sha256": "228ab01aeb7d4aa7db7ab15e5a15b1f1f5f3991088143dc4fefbe17978747781"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/reproducibility.json",
+      "sha256": "19e68f606178e7377735dc75f6f4866e9eb73accd31dfb4f9606dae24346a798"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/scene-fixture.json",
+      "sha256": "2e25d9c253a7aaa3be51abcf7f8ce3aede76cffd7e25bdd35b221aaa1585bd59"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/snapshots.json",
+      "sha256": "3982e88a71380e374621b1566d93a6876589ad3f1213faaefe70e7723df4b73e"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/static-check.json",
+      "sha256": "e0a4a7674fbacc170b8e12643faede5c7268f0ea77d5e83d8b032c3d7c12db48"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/preview/three-positions.jpg",
+      "sha256": "289c4619d98c2c4befc0ff30d443f24d32353e5896d420a50744daba5c72ceba"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/common.py",
+      "sha256": "1bdd320e17221f48a32c4d5ce1aefcd442546cd5e50961a370da7efff62caf3f"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/finalize.py",
+      "sha256": "7772ce916602f15d3436120df8a77ce89ebfb85f9e52de8187b05d44ce209a06"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/godot_check.py",
+      "sha256": "dcf1019d06c39bccf88f5045d54032daa316cd6a9841f272112b657915e3d510"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/prepare.py",
+      "sha256": "333e294673f30b9da344c84f4805446681d067f8866a931516362c16b0b5795a"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/publish.py",
+      "sha256": "c3ab1f395c846630a2428f1a21288d7f637a894de6f35be553a00d18453a9a92"
+    },
+    {
+      "path": "technical/wisp-moonwater-v2/recipes/verify.gd",
+      "sha256": "7698414d4fc911ecf39b4f1ce183d7c216f7c4684ef27ea4f8a34dabc8c6ed40"
+    }
+  ],
+  "approval": "all three V2 positions approved for development integration; final release separate",
+  "previous_package": "technical/wisp-three-position-v1 preserved unchanged"
+}
