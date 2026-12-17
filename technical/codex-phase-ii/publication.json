@@ -1,0 +1,1906 @@
+{
+  "format": 1,
+  "date": "2026-12-17",
+  "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+  "game_repository": "https://github.com/Eren-Enou/Moonburrow",
+  "game_art_branch": "art/technical-preparation-phase-ii",
+  "game_art_commit": "92383f42d58e0a714be6616aea7fd156bdaef628",
+  "exports": [
+    {
+      "central_path": "technical/codex-phase-ii/prepared/BUTTON-01.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-01.png",
+      "sha256": "35e417d18607cb074d3e225eeb7ea3367775e80016c4a7bc33b25d0e778abdd5",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "BUTTON-01",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/Button/BUTTON-01.png",
+        "source_sha256": "fdbda9e845834f391ea8ff3d455e32fdd74907db6466e0a88a1b7f2dc6dc7ae0",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-01.png",
+        "sha256": "35e417d18607cb074d3e225eeb7ea3367775e80016c4a7bc33b25d0e778abdd5",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            100,
+            2,
+            964,
+            1442
+          ],
+          "uniform_size": [
+            354,
+            590
+          ],
+          "position": [
+            79,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 2445,
+            "low_alpha_outlier_RGB_repaired": 9783,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/BUTTON-01.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/BUTTON-02-V2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-02-V2.png",
+      "sha256": "b803fb772ac6ee579b9c5600a104621bd3a2daf2fdeefd47dcc2ccc3cee145b8",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "BUTTON-02-V2",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/Button/BUTTON-02-V2.png",
+        "source_sha256": "54379c991b1a69e67f342a72ed096c77697887723199b44dc2786c61463611eb",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-02-V2.png",
+        "sha256": "b803fb772ac6ee579b9c5600a104621bd3a2daf2fdeefd47dcc2ccc3cee145b8",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            31,
+            1,
+            1053,
+            1441
+          ],
+          "uniform_size": [
+            419,
+            590
+          ],
+          "position": [
+            46,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 7967,
+            "low_alpha_outlier_RGB_repaired": 9574,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/BUTTON-02-V2.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/BUTTON-03.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-03.png",
+      "sha256": "9578513a271f5046c345fa88be7ad7205cc59209e27441c5c2fe63494f24a092",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "BUTTON-03",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/Button/BUTTON-03.png",
+        "source_sha256": "69b86d753860abf8164b720cb4e08e4293aaf050a91a95ac724063d112729973",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/BUTTON-03.png",
+        "sha256": "9578513a271f5046c345fa88be7ad7205cc59209e27441c5c2fe63494f24a092",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            36,
+            5,
+            1114,
+            1353
+          ],
+          "uniform_size": [
+            352,
+            440
+          ],
+          "position": [
+            80,
+            170
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 7463,
+            "low_alpha_outlier_RGB_repaired": 10624,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/BUTTON-03.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/CINDER-00-H3.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/CINDER-00-H3.png",
+      "sha256": "fc6845b798ed60d27d492c154c724dc21c80b993020893925974f7eb0500ed92",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "CINDER-00-H3",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/masters/CINDER-00_h3.png",
+        "source_sha256": "aa4e604c0015bab91c6c46fac0c881d678efa9806a2dbef0419d53e5cc6d4b30",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/CINDER-00-H3.png",
+        "sha256": "fc6845b798ed60d27d492c154c724dc21c80b993020893925974f7eb0500ed92",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            50,
+            33,
+            983,
+            1411
+          ],
+          "uniform_size": [
+            399,
+            590
+          ],
+          "position": [
+            56,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 2315,
+            "low_alpha_outlier_RGB_repaired": 9793,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/CINDER-00-H3.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/CINDER-01-FP1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/CINDER-01-FP1.png",
+      "sha256": "4ff5669dd3d826c52880560e0c4f389f6efe19e59ed2889250adbb503b8af6fc",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "CINDER-01-FP1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/cinder/CINDER-01_fp1.png",
+        "source_sha256": "f42c29b6220af19a843758dd625e32fe598ee54e1d12dc651f0e0c1899fb1259",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/CINDER-01-FP1.png",
+        "sha256": "4ff5669dd3d826c52880560e0c4f389f6efe19e59ed2889250adbb503b8af6fc",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            57,
+            88,
+            1470,
+            942
+          ],
+          "uniform_size": [
+            460,
+            278
+          ],
+          "position": [
+            26,
+            332
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 1159,
+            "low_alpha_outlier_RGB_repaired": 0,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/CINDER-01-FP1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/CINDER-02-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/CINDER-02-v1.png",
+      "sha256": "585e39ed02c4dbb8f76f40924b944de8aa9db5e4156b99b39dac6d2f65e872b0",
+      "frame": [
+        1280,
+        801
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "CINDER-02-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/cinder/CINDER-02_v1.png",
+        "source_sha256": "fd2093ca8e0529b8fd4e4c9b8fb666c5cc8a2cdb8995881505af051ccd383899",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/CINDER-02-v1.png",
+        "sha256": "585e39ed02c4dbb8f76f40924b944de8aa9db5e4156b99b39dac6d2f65e872b0",
+        "frame": [
+          1280,
+          801
+        ],
+        "registration": {
+          "frame": [
+            1280,
+            801
+          ],
+          "uniform_scale": 0.807061790668348,
+          "canvas_note": "Native aspect retained within integer pixel rounding; do not stretch source to a generic tale frame."
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/CINDER-02-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/CINDER-03-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/CINDER-03-v1.png",
+      "sha256": "fcbbe776221b8e0ab2145cf9cf5a9187b71399d7ff58a1c772e9414debff7e12",
+      "frame": [
+        512,
+        384
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "CINDER-03-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/cinder/CINDER-03_v1.png",
+        "source_sha256": "ada9040a5a09ef5e9bb4ad2f693c24e8488cc24efd347cb83e3669829cd1733b",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/CINDER-03-v1.png",
+        "sha256": "fcbbe776221b8e0ab2145cf9cf5a9187b71399d7ff58a1c772e9414debff7e12",
+        "frame": [
+          512,
+          384
+        ],
+        "registration": {
+          "crop": [
+            43,
+            56,
+            1492,
+            967
+          ],
+          "uniform_size": [
+            450,
+            283
+          ],
+          "position": [
+            31,
+            50
+          ],
+          "frame": [
+            512,
+            384
+          ],
+          "foot": null,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 922,
+            "low_alpha_outlier_RGB_repaired": 0,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/CINDER-03-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/HEX-03-paw-fur-candidate-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/HEX-03-paw-fur-candidate-v2.png",
+      "sha256": "ec596d548426f95dbb7c2844b9afd7cecd0301be44475ea4174a827aa46cdcf4",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "hex-artistic-candidate",
+      "source_record": {
+        "asset_id": "HEX-03",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/HEX-03-paw-fur-candidate-v2.png",
+        "source_path": "approved/Hex/HEX-03__Quiet_Study.webp",
+        "source_sha256": "1370a59578f748b0d767e3545f6e611320a2110434ece0302aac1730841501d4",
+        "native_outside_mask_exact": true,
+        "native_alpha_exact": true,
+        "edit": "Generated fur only within two documented sole-pad masks; book, face, clothing, silhouette and alpha untouched outside masks. Further inherited cleanup/fitting documented separately.",
+        "approval": "owner review required; original unchanged",
+        "registration": {
+          "crop": [
+            5,
+            4,
+            1213,
+            1265
+          ],
+          "uniform_size": [
+            422,
+            440
+          ],
+          "position": [
+            45,
+            170
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610
+        }
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/HEX-14A-edge-falloff-candidate-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/HEX-14A-edge-falloff-candidate-v2.png",
+      "sha256": "8c950121e8fbb7a3b84c51b5ac338edc364b06229014997bb5cfa08c5ff40bca",
+      "frame": [
+        1024,
+        384
+      ],
+      "classification": "hex-artistic-candidate",
+      "source_record": {
+        "asset_id": "HEX-14A",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/HEX-14A-edge-falloff-candidate-v2.png",
+        "source_path": "approved/Hex/HEX-14A__Moons_Echo_Slender_Ribbon.webp",
+        "source_sha256": "dd75017dfcb6cffb9f5df5fd6b05edfb9dee74a425bbf2e0ba2ba3081833b8e3",
+        "edge_falloff_source_pixels": 28,
+        "interior_alpha_exact_outside_falloff": true,
+        "edit": "Smooth alpha taper at original source boundary; no invented extension or repaired-detail claim. Fitted to the same1024x384 component frame; exact crop/scale/position are recorded for review.",
+        "approval": "owner review required for restrained falloff",
+        "registration": {
+          "crop": [
+            2,
+            4,
+            2047,
+            621
+          ],
+          "uniform_size": [
+            1000,
+            302
+          ],
+          "position": [
+            12,
+            41
+          ],
+          "frame": [
+            1024,
+            384
+          ],
+          "foot": null
+        }
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/HEX-17-text-safe-candidate-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/HEX-17-text-safe-candidate-v2.png",
+      "sha256": "604f69ab329b832bf2ca596285dc5045b0daaedea47dfa5b8b943c44c7d202d9",
+      "frame": [
+        1280,
+        1600
+      ],
+      "classification": "hex-artistic-candidate",
+      "source_record": {
+        "asset_id": "HEX-17-V2",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/HEX-17-text-safe-candidate-v2.png",
+        "source_path": "approved/Hex/HEX-17-V2__Experimental_Notebook.webp",
+        "source_sha256": "f345228ae27f24acb36929205df0facd32108166691f4aabbf962f0c39c9a1e2",
+        "frame": [
+          1280,
+          1600
+        ],
+        "source_leaf_crop": [
+          760,
+          20,
+          1470,
+          945
+        ],
+        "source_grid": [
+          [
+            0,
+            100,
+            610,
+            710
+          ],
+          [
+            0,
+            210,
+            560,
+            925
+          ]
+        ],
+        "destination_grid": [
+          [
+            0,
+            150,
+            1180,
+            1280
+          ],
+          [
+            0,
+            90,
+            1475,
+            1600
+          ]
+        ],
+        "safe_rect": [
+          165,
+          104,
+          1008,
+          1346
+        ],
+        "edit": "Nine-slice reflow keeps decorative bands outside the existing text-safe rectangle and expands only original blank parchment. This changes decorative layout/scale, not the original source.",
+        "approval": "owner review required for reflow; app text layout still needs actual checking"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/MOREL-01-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/MOREL-01-v1.png",
+      "sha256": "0b6971b8b4000ee697fd0d511e8ff7084577c32396d586aaf420eb372b44548c",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "MOREL-01-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/morel/MOREL-01_v1.png",
+        "source_sha256": "c5e1f4366c1e8a71f5acb98a6356813910c5f3035a9061124691229edefa3ad3",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/MOREL-01-v1.png",
+        "sha256": "0b6971b8b4000ee697fd0d511e8ff7084577c32396d586aaf420eb372b44548c",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            124,
+            0,
+            944,
+            1446
+          ],
+          "uniform_size": [
+            335,
+            590
+          ],
+          "position": [
+            88,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 1445,
+            "low_alpha_outlier_RGB_repaired": 12130,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/MOREL-01-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/MOREL-02-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/MOREL-02-v1.png",
+      "sha256": "03b8b4aac459d55c4ae03560b4716d7666c86c36601b16f94e07d426edf6246c",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "MOREL-02-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/morel/MOREL-02_v1.png",
+        "source_sha256": "732f9b10a47c9b1e0f2963f448861543f82caf9baeb3165c7a18cc96e5e64a1b",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/MOREL-02-v1.png",
+        "sha256": "03b8b4aac459d55c4ae03560b4716d7666c86c36601b16f94e07d426edf6246c",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            120,
+            10,
+            937,
+            1418
+          ],
+          "uniform_size": [
+            342,
+            590
+          ],
+          "position": [
+            85,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 1179,
+            "low_alpha_outlier_RGB_repaired": 9775,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/MOREL-02-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/NYX-00-H5.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/NYX-00-H5.png",
+      "sha256": "6c235283255c30764aad3f0fa164873a12af7d6abdccd4c40f9eeba152a47b7d",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "NYX-00-H5",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/masters/NYX-00_h5.png",
+        "source_sha256": "8dfb4ce913f59edd2ba5051b0fd97257cad4a1f4f67fdb4b2ec5c894c0168749",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/NYX-00-H5.png",
+        "sha256": "6c235283255c30764aad3f0fa164873a12af7d6abdccd4c40f9eeba152a47b7d",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            135,
+            0,
+            926,
+            1448
+          ],
+          "uniform_size": [
+            322,
+            590
+          ],
+          "position": [
+            95,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 4473,
+            "low_alpha_outlier_RGB_repaired": 8539,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/NYX-00-H5.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/NYX-01-FP2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/NYX-01-FP2.png",
+      "sha256": "a1417bdd4d76124027df84059de770e7fb7b0a53fe521c39e6611feb01752bd1",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "NYX-01-FP2",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/nyx/NYX-01_fp2.png",
+        "source_sha256": "d4ab7f01dfd08241a6fa5eceee252b95965847be4903dba1d7b1508e5a16c1ef",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/NYX-01-FP2.png",
+        "sha256": "a1417bdd4d76124027df84059de770e7fb7b0a53fe521c39e6611feb01752bd1",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            138,
+            5,
+            914,
+            1447
+          ],
+          "uniform_size": [
+            318,
+            590
+          ],
+          "position": [
+            97,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 1603,
+            "low_alpha_outlier_RGB_repaired": 8428,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed.",
+          "Approved FP2 story pose remains distinct from newly approved H5 master. Forehead motif consistency is an owner decision; FP3 has not been promoted."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/NYX-01-FP2.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/NYX-02-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/NYX-02-v1.png",
+      "sha256": "41ceffe61e0c556065cce37c9ba8f4e95615986bc13044e727fe45524516e7c4",
+      "frame": [
+        1280,
+        801
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "NYX-02-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/nyx/NYX-02_v1.png",
+        "source_sha256": "8c8d40eadb9830efafff251e745497c12a73dc403e1553ec24834d61e09c732d",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/NYX-02-v1.png",
+        "sha256": "41ceffe61e0c556065cce37c9ba8f4e95615986bc13044e727fe45524516e7c4",
+        "frame": [
+          1280,
+          801
+        ],
+        "registration": {
+          "frame": [
+            1280,
+            801
+          ],
+          "uniform_scale": 0.807061790668348,
+          "canvas_note": "Native aspect retained within integer pixel rounding; do not stretch source to a generic tale frame."
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/NYX-02-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/SELENE-00-H4.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/SELENE-00-H4.png",
+      "sha256": "ab2a2624e2074d289af206e75cd377cbfc404e3c3870d0490dbe485cb52c2b5f",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "SELENE-00-H4",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/masters/SELENE-00_h4.png",
+        "source_sha256": "91e3b9df2032b51aedc3359546d80e8f096f4983f7c66bdc0e107091cebcf10b",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/SELENE-00-H4.png",
+        "sha256": "ab2a2624e2074d289af206e75cd377cbfc404e3c3870d0490dbe485cb52c2b5f",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            105,
+            5,
+            955,
+            1435
+          ],
+          "uniform_size": [
+            351,
+            590
+          ],
+          "position": [
+            80,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 2454,
+            "low_alpha_outlier_RGB_repaired": 13505,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/SELENE-00-H4.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/SELENE-03-FP2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/SELENE-03-FP2.png",
+      "sha256": "72f1474b7cd6021a7b7bdb1773dbc25709b2bb84d34ffe3a5a22ce2ea36cf82d",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "SELENE-03-FP2",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/selene/SELENE-03_fp2.png",
+        "source_sha256": "c8d4a59f4498512c39d7e7b07ba3abb7f4bd4c523097f0caa61db970e1be27da",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/SELENE-03-FP2.png",
+        "sha256": "72f1474b7cd6021a7b7bdb1773dbc25709b2bb84d34ffe3a5a22ce2ea36cf82d",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            62,
+            4,
+            1039,
+            1443
+          ],
+          "uniform_size": [
+            401,
+            590
+          ],
+          "position": [
+            55,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 3134,
+            "low_alpha_outlier_RGB_repaired": 14562,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/SELENE-03-FP2.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/SELENE-04-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/SELENE-04-v1.png",
+      "sha256": "26092676253b9bf9504c4bca77edb1011757607e2738c9d8bbbc73c5fa5ae689",
+      "frame": [
+        1280,
+        801
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "SELENE-04-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/selene/SELENE-04_v1.png",
+        "source_sha256": "69dac90c9b243360ee9baa7daeabb0d18b6996c580e1a3ab0d121a9661cd881a",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/SELENE-04-v1.png",
+        "sha256": "26092676253b9bf9504c4bca77edb1011757607e2738c9d8bbbc73c5fa5ae689",
+        "frame": [
+          1280,
+          801
+        ],
+        "registration": {
+          "frame": [
+            1280,
+            801
+          ],
+          "uniform_scale": 0.807061790668348,
+          "canvas_note": "Native aspect retained within integer pixel rounding; do not stretch source to a generic tale frame."
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/SELENE-04-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/SELENE-05-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/SELENE-05-v2.png",
+      "sha256": "cfce6ac3e863e7a5ddef9490e4727b8986e222d514d230e6d4b0245f4f7114fb",
+      "frame": [
+        320,
+        240
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "SELENE-05-v2",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/selene/SELENE-05_v2.png",
+        "source_sha256": "4933ae2d36b9bab2623226239db225b61129f49b3c7076f3d9c38fca35eb5027",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/SELENE-05-v2.png",
+        "sha256": "cfce6ac3e863e7a5ddef9490e4727b8986e222d514d230e6d4b0245f4f7114fb",
+        "frame": [
+          320,
+          240
+        ],
+        "registration": {
+          "crop": [
+            539,
+            63,
+            1227,
+            624
+          ],
+          "uniform_size": [
+            245,
+            200
+          ],
+          "position": [
+            37,
+            20
+          ],
+          "frame": [
+            320,
+            240
+          ],
+          "foot": null,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 585,
+            "low_alpha_outlier_RGB_repaired": 2980,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/SELENE-05-v2.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-04-picture-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-04-picture-v2.png",
+      "sha256": "f43634ee1d9f60ee8ee615f0a7ea3d3d38e7a13789f4d829296d12af753de66b",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-04-table-layer-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-04-table-layer-v2.png",
+      "sha256": "92f6f93a0bc8bb5681ef66b2230ef93846d2634f7924f556afac865164591e38",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-04-table-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-04-table-shadow-v2.png",
+      "sha256": "99d65d675de6fd7a8903220789aaf2db35712282c0283df07490ccebee452341",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-05-framed-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-05-framed-v2.png",
+      "sha256": "e6e090a06a49aa22b9d9755831ef5ea2ce688dd2877dd75cecfffd5aca415f5a",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06A-fabric-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06A-fabric-v2.png",
+      "sha256": "eb6f0757382246d11c4ff7769ea962c914e387b9d83f3aac696f7cc565d00bdc",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06A-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06A-shadow-v2.png",
+      "sha256": "7425d8a9d4075a268b1080505398199cde14712859cd7cac98dde2986d609f7e",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06A-trim-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06A-trim-v2.png",
+      "sha256": "ee373bd9286c15a37f253e49594773906361e465a15b9643c560c62118af6097",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06B-fabric-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06B-fabric-v2.png",
+      "sha256": "2b4a17c38a41ce7a58818eaa63273fbb3ffe584279b5fb232e227ff82ab5f09f",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06B-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06B-shadow-v2.png",
+      "sha256": "36fb80a9b4e149e817fe8c62974c4abd083be62c325aecb47e00ab466a786689",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06B-trim-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06B-trim-v2.png",
+      "sha256": "ce645594ba933b958b9b06e0adfaf38696a8575279019ee231984a06063a81de",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06C-fabric-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06C-fabric-v2.png",
+      "sha256": "526b756913b3167b4b09491dfbb7e45fa368fd6933950fe7e8a524f4706800f2",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06C-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06C-shadow-v2.png",
+      "sha256": "de34ccab94d392a692111fe06e673e30c02b1f714a6a8f6af0c08f3f767ff94a",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-06C-trim-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-06C-trim-v2.png",
+      "sha256": "cb553a14b8749c870295601d2f8f70feefdd3d4a92c4d64900cd84a0357127bf",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07A-registered-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07A-registered-v2.png",
+      "sha256": "1a5e3020445992e02964dd939636311123070d79d7ffc56e62824de142f4aab4",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07A-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07A-shadow-v2.png",
+      "sha256": "c452d9a2e9a943d20d6c1f4bb67cdd692ddd9fa1ef611fec341fead3c9106d5d",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07B-registered-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07B-registered-v2.png",
+      "sha256": "a20737640491c15fda4be78032bc8e3962bdd981bbf538192968aae7988eb58b",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07B-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07B-shadow-v2.png",
+      "sha256": "fb0c92b9afa5a99d287e06ee606725a47643008c4aa7eb4a1ff9f359e1fbf1aa",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07C-registered-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07C-registered-v2.png",
+      "sha256": "63c58725bf50ffbd315df737f7609cf57ccc22010e503a6a738775e44717294d",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/VELVET-07C-shadow-v2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/VELVET-07C-shadow-v2.png",
+      "sha256": "38104789aa6ddf38178c9e3ae94f3a09b127f25cfeb34ff2a15bb4270c8373dc",
+      "frame": [
+        1280,
+        800
+      ],
+      "classification": "velvet-current-contract-adaptation",
+      "source_record": null,
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/WISP-00-H5.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/WISP-00-H5.png",
+      "sha256": "3c6facde6d35588bdc2ee845455e75320f3a060e7a9a4d0de9c404e2d0204420",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "WISP-00-H5",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/masters/WISP-00_h5.png",
+        "source_sha256": "0d65f26ca883fb79cec9de365b00a8c7df935a8364bb8d4bc78550f8fa2522a4",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/WISP-00-H5.png",
+        "sha256": "3c6facde6d35588bdc2ee845455e75320f3a060e7a9a4d0de9c404e2d0204420",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            22,
+            2,
+            1076,
+            1427
+          ],
+          "uniform_size": [
+            436,
+            590
+          ],
+          "position": [
+            38,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 19742,
+            "low_alpha_outlier_RGB_repaired": 14134,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/WISP-00-H5.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/WISP-01-FP2.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/WISP-01-FP2.png",
+      "sha256": "7369902a3bdd40c370f2dcb62e4541e510c2e7f385b47092be1778a800e79ed0",
+      "frame": [
+        512,
+        640
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "WISP-01-FP2",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/wisp/WISP-01_fp2.png",
+        "source_sha256": "e77980e28133839aafb8f572c86258cab3bdaf4bfcaf5b00b277f73895562907",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/WISP-01-FP2.png",
+        "sha256": "7369902a3bdd40c370f2dcb62e4541e510c2e7f385b47092be1778a800e79ed0",
+        "frame": [
+          512,
+          640
+        ],
+        "registration": {
+          "crop": [
+            3,
+            0,
+            1084,
+            1445
+          ],
+          "uniform_size": [
+            441,
+            590
+          ],
+          "position": [
+            35,
+            20
+          ],
+          "frame": [
+            512,
+            640
+          ],
+          "foot": 610,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 4222,
+            "low_alpha_outlier_RGB_repaired": 12200,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [
+          "Proposed ground(256,610); current Home centres a118px aspect-fit box, so final app grounding/optical scale must be reviewed.",
+          "Approved FP2 story pose remains distinct from newly approved H5 master. Forehead motif consistency is an owner decision; FP3 has not been promoted."
+        ],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/WISP-01-FP2.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/WISP-02-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/WISP-02-v1.png",
+      "sha256": "f6407a7040db32972971758276d2e36d32064fe4b19ec44288db638685e7109d",
+      "frame": [
+        1280,
+        801
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "WISP-02-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/wisp/WISP-02_v1.png",
+        "source_sha256": "2b9fb3d9f81ccdb3c99ef3faca51a26bc1f470a97f8eb43baa6e550aa85c2386",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/WISP-02-v1.png",
+        "sha256": "f6407a7040db32972971758276d2e36d32064fe4b19ec44288db638685e7109d",
+        "frame": [
+          1280,
+          801
+        ],
+        "registration": {
+          "frame": [
+            1280,
+            801
+          ],
+          "uniform_scale": 0.807061790668348,
+          "canvas_note": "Native aspect retained within integer pixel rounding; do not stretch source to a generic tale frame."
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/WISP-02-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    },
+    {
+      "central_path": "technical/codex-phase-ii/prepared/WISP-03-v1.png",
+      "game_path": "assets/art-prepared/familiar-phase-ii-v1/WISP-03-v1.png",
+      "sha256": "61d5d0024607471a8a1397ebee701d636f23a33afb1219cf2107565e1fd12964",
+      "frame": [
+        256,
+        384
+      ],
+      "classification": "approved-source-technical-candidate",
+      "source_record": {
+        "asset_id": "WISP-03-v1",
+        "source_repository": "https://github.com/Eren-Enou/moonburrow-art",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/wisp/WISP-03_v1.png",
+        "source_sha256": "2b2cc81564daf57d15cc9d3faaddd34fca56e2c5103e068c9330ff2dac154770",
+        "source_approval": "approved-source",
+        "technical_status": "prepared-review-candidate",
+        "output": "assets/art-prepared/familiar-phase-ii-v1/WISP-03-v1.png",
+        "sha256": "61d5d0024607471a8a1397ebee701d636f23a33afb1219cf2107565e1fd12964",
+        "frame": [
+          256,
+          384
+        ],
+        "registration": {
+          "crop": [
+            201,
+            22,
+            872,
+            1408
+          ],
+          "uniform_size": [
+            165,
+            340
+          ],
+          "position": [
+            45,
+            22
+          ],
+          "frame": [
+            256,
+            384
+          ],
+          "foot": null,
+          "cleanup": {
+            "negligible_detached_alpha_removed": 8840,
+            "low_alpha_outlier_RGB_repaired": 3334,
+            "rule": "Only alpha<=4 farther than8px from alpha>=32 removed; glow removal additionally requires extreme red/yellow chroma. Alpha1..23 RGB outliers within8px repaired from nearest reliable pigment. No erosion, no global hard-alpha threshold."
+          }
+        },
+        "limitations": [],
+        "application_integration": "not integrated",
+        "application_destination": "proposed res://assets/art-prepared/familiar-phase-ii-v1/WISP-03-v1.png"
+      },
+      "approval": "technical review candidate; not release approval",
+      "application_integration": "not integrated by this art workstream"
+    }
+  ],
+  "files": [
+    {
+      "path": "technical/codex-phase-ii/manifests/atelier-readiness.json",
+      "sha256": "9cf590ab7cd68c9537cd1592a271fa11e7a9cf959c1475fbd470a1f1b78cef04"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/central-reconciliation.json",
+      "sha256": "4ff20c009db5ac8d751807375470f5712af73c9846b51a3a0bd04c3e7fa43878"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/godot-check.json",
+      "sha256": "b8943f30d8e0024a7d45d192eaf44064f3e998430a75a924638240532aacdf6c"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/hex-solutions.json",
+      "sha256": "a5bd921be09a17a8c77f64892c3c3a0b0544984f40496982bf7c6aefbbd23cf1"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/integration-manifest.json",
+      "sha256": "3bc9294fffd0581348e773e603b3ac802149ef2755ef11ae4758be4f5281f65c"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/package-validation.json",
+      "sha256": "21e42796cd671ea5b0b99cd18115b1b7145c17cbeedb1608feecfb78f205406d"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/prepared-assets.json",
+      "sha256": "de1e6e76562532e1dbc7a15208830f8347d6eb442b2dbffa8aa723bc41f15f2e"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/reproducibility.json",
+      "sha256": "a9e5c9d40a81bfb091a3b84b9d86b217c2eeb25686418cf4414731febbed106d"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/snapshots.json",
+      "sha256": "8e546de36e8f374f8ffd84fdb8a04ada1cfd7832bf550fa8941e4f7ef446e915"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/technical-proofs.json",
+      "sha256": "ad0fd35c2d77e42d930083439edd340b51f883abd30f1b9b71d0301beb439b73"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/validation.json",
+      "sha256": "5a96e69fa0c6519f578932a33731aef6ce2341c64d7ce074cf2d91882419b832"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/velvet-contract.json",
+      "sha256": "7d171f5a6411ecc86641343eda3d347a3a5bfa2c50749277cd1aca0ed6355d93"
+    },
+    {
+      "path": "technical/codex-phase-ii/manifests/velvet-scene-candidate.json",
+      "sha256": "3f616ce08ad6bf93d4b2ec393265a205c47ac33d68b43472e4a24cdc4ad95d32"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-01.png",
+      "sha256": "35e417d18607cb074d3e225eeb7ea3367775e80016c4a7bc33b25d0e778abdd5"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-01.png.import",
+      "sha256": "98e1c06c459ec2a4e613d1e2d66f0c884c5fb886576f74a3265d3a92c8591403"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-02-V2.png",
+      "sha256": "b803fb772ac6ee579b9c5600a104621bd3a2daf2fdeefd47dcc2ccc3cee145b8"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-02-V2.png.import",
+      "sha256": "37224ada5c8991608258af518e2657d4e39fcc43eb731268cfa9f0a83bd17541"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-03.png",
+      "sha256": "9578513a271f5046c345fa88be7ad7205cc59209e27441c5c2fe63494f24a092"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/BUTTON-03.png.import",
+      "sha256": "cb510c6c5a17cd36601d4697ff22968d568fb4aef2b88246f7bf7a9b7d72a758"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-00-H3.png",
+      "sha256": "fc6845b798ed60d27d492c154c724dc21c80b993020893925974f7eb0500ed92"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-00-H3.png.import",
+      "sha256": "2680096dfaab90a08580e7a87e4a33301d369dc7bd940d0a2646468889b2a7b7"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-01-FP1.png",
+      "sha256": "4ff5669dd3d826c52880560e0c4f389f6efe19e59ed2889250adbb503b8af6fc"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-01-FP1.png.import",
+      "sha256": "121bc1feeeef0f600f2a03211a24ad791609d2c412dbe5e2661fde4b5d4a636c"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-02-v1.png",
+      "sha256": "585e39ed02c4dbb8f76f40924b944de8aa9db5e4156b99b39dac6d2f65e872b0"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-02-v1.png.import",
+      "sha256": "3c1a6a8a8f5d8a53dfe52eb62cda60c54f2cb9adaab8a2bac0c542b250c82aa4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-03-v1.png",
+      "sha256": "fcbbe776221b8e0ab2145cf9cf5a9187b71399d7ff58a1c772e9414debff7e12"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/CINDER-03-v1.png.import",
+      "sha256": "2508c79f0d48dce78460f4e22de34f71e87650a26a00f8b82d121fecb5be342a"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-03-paw-fur-candidate-v2.png",
+      "sha256": "ec596d548426f95dbb7c2844b9afd7cecd0301be44475ea4174a827aa46cdcf4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-03-paw-fur-candidate-v2.png.import",
+      "sha256": "bea036eeef6bdcf7d2ee2a09abba7d79f1e976511395f63e10a0295c0e816db6"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-14A-edge-falloff-candidate-v2.png",
+      "sha256": "8c950121e8fbb7a3b84c51b5ac338edc364b06229014997bb5cfa08c5ff40bca"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-14A-edge-falloff-candidate-v2.png.import",
+      "sha256": "1da7589b99e4403f8a77afa52437a34be45498f3eef7be37c25165f5b480f345"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-17-text-safe-candidate-v2.png",
+      "sha256": "604f69ab329b832bf2ca596285dc5045b0daaedea47dfa5b8b943c44c7d202d9"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/HEX-17-text-safe-candidate-v2.png.import",
+      "sha256": "fab3c765dac96b10dc2848004588460fe203ac8d86adefe9755dfd64e16cb2fd"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/MOREL-01-v1.png",
+      "sha256": "0b6971b8b4000ee697fd0d511e8ff7084577c32396d586aaf420eb372b44548c"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/MOREL-01-v1.png.import",
+      "sha256": "d8f4a86716ebbfe8f72e7796a9ac1922f399b4bd283c73022cbbf098a5425749"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/MOREL-02-v1.png",
+      "sha256": "03b8b4aac459d55c4ae03560b4716d7666c86c36601b16f94e07d426edf6246c"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/MOREL-02-v1.png.import",
+      "sha256": "71cead538bc75b13897bb211aaeabf4a6a3eb971b85eee952fdb465d0050578e"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-00-H5.png",
+      "sha256": "6c235283255c30764aad3f0fa164873a12af7d6abdccd4c40f9eeba152a47b7d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-00-H5.png.import",
+      "sha256": "6d89a9464c7234a7dfec455500a1bce8c0c36ef82d84ef963c5b87baab4a4aea"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-01-FP2.png",
+      "sha256": "a1417bdd4d76124027df84059de770e7fb7b0a53fe521c39e6611feb01752bd1"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-01-FP2.png.import",
+      "sha256": "b23b577f706c9721397fbc19be55e0c938e43d7171a9ad7ec1bae38a7292fc2c"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-02-v1.png",
+      "sha256": "41ceffe61e0c556065cce37c9ba8f4e95615986bc13044e727fe45524516e7c4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/NYX-02-v1.png.import",
+      "sha256": "ddb1e73f41a07ceaccbe15b949e3c51818bb7c19b762e8c6196ec76f19e88fac"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-00-H4.png",
+      "sha256": "ab2a2624e2074d289af206e75cd377cbfc404e3c3870d0490dbe485cb52c2b5f"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-00-H4.png.import",
+      "sha256": "f5dcad0a811bd238f39af3fd7d8cacc614aa9d313db819027cb0e1950848ff4b"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-03-FP2.png",
+      "sha256": "72f1474b7cd6021a7b7bdb1773dbc25709b2bb84d34ffe3a5a22ce2ea36cf82d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-03-FP2.png.import",
+      "sha256": "cc3014676962aa30946e2589e06d6b0d03b6c5ed66cbaf4d4ab003e49c193888"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-04-v1.png",
+      "sha256": "26092676253b9bf9504c4bca77edb1011757607e2738c9d8bbbc73c5fa5ae689"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-04-v1.png.import",
+      "sha256": "62e4448a90538a08acb3958dc9e3d80835a0d6f2d106c9e51ee587f349ecd8b4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-05-v2.png",
+      "sha256": "cfce6ac3e863e7a5ddef9490e4727b8986e222d514d230e6d4b0245f4f7114fb"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/SELENE-05-v2.png.import",
+      "sha256": "edf340c623bc9a80fc22ce20300a2b89a8be61ca4951d37ca5aad607c1bd23eb"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-picture-v2.png",
+      "sha256": "f43634ee1d9f60ee8ee615f0a7ea3d3d38e7a13789f4d829296d12af753de66b"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-picture-v2.png.import",
+      "sha256": "16fb612797b06524e65ff10a01f53283b364b73bf5122d9b14b17dd39c91ffba"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-table-layer-v2.png",
+      "sha256": "92f6f93a0bc8bb5681ef66b2230ef93846d2634f7924f556afac865164591e38"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-table-layer-v2.png.import",
+      "sha256": "3b2ff89bc0cece9c95124a690a8f7c474cc82d99108e668b6ed66bf7db436d32"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-table-shadow-v2.png",
+      "sha256": "99d65d675de6fd7a8903220789aaf2db35712282c0283df07490ccebee452341"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-04-table-shadow-v2.png.import",
+      "sha256": "e60d12bc47fb0d68cbebf9cd8e21da2e86217aee82a0810023d5729045712b26"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-05-framed-v2.png",
+      "sha256": "e6e090a06a49aa22b9d9755831ef5ea2ce688dd2877dd75cecfffd5aca415f5a"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-05-framed-v2.png.import",
+      "sha256": "2da1c4996734e4aa02dca83ccd2a95b3f5b53a26e25fc8248ad8077cde9ed838"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-fabric-v2.png",
+      "sha256": "eb6f0757382246d11c4ff7769ea962c914e387b9d83f3aac696f7cc565d00bdc"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-fabric-v2.png.import",
+      "sha256": "ced9104d3000f9b449c0e9eafcb6a551476d9691e76f109e32eeb227d759c13a"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-shadow-v2.png",
+      "sha256": "7425d8a9d4075a268b1080505398199cde14712859cd7cac98dde2986d609f7e"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-shadow-v2.png.import",
+      "sha256": "50a899b7dac78c3cb77b4f88c7ca0bdca5ff16e7ff24eca8bbd850fcc5e10821"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-trim-v2.png",
+      "sha256": "ee373bd9286c15a37f253e49594773906361e465a15b9643c560c62118af6097"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06A-trim-v2.png.import",
+      "sha256": "cd21ea250d6a478802140cff5126ce5ddcc4ac2b89aebc8fe76b60d11569ed41"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-fabric-v2.png",
+      "sha256": "2b4a17c38a41ce7a58818eaa63273fbb3ffe584279b5fb232e227ff82ab5f09f"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-fabric-v2.png.import",
+      "sha256": "cc9f12b156f0f3e193fe59c61d649e89d9c0ba69754e26c90038b21fb900f7fd"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-shadow-v2.png",
+      "sha256": "36fb80a9b4e149e817fe8c62974c4abd083be62c325aecb47e00ab466a786689"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-shadow-v2.png.import",
+      "sha256": "ea66c380d0b1ed64cff46ff9daa98ec8d5da2a712ce4b0dec47a9dce438ad022"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-trim-v2.png",
+      "sha256": "ce645594ba933b958b9b06e0adfaf38696a8575279019ee231984a06063a81de"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06B-trim-v2.png.import",
+      "sha256": "600541fd087407af96da810d335753207c7835c7babdd50e277e503a161456e4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-fabric-v2.png",
+      "sha256": "526b756913b3167b4b09491dfbb7e45fa368fd6933950fe7e8a524f4706800f2"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-fabric-v2.png.import",
+      "sha256": "be49a4c65ac4892a466334dd6a5b87e58affb1a23a9c31c84a400574a5d28862"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-shadow-v2.png",
+      "sha256": "de34ccab94d392a692111fe06e673e30c02b1f714a6a8f6af0c08f3f767ff94a"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-shadow-v2.png.import",
+      "sha256": "0e1dc5719ebc5d621be5c445d37462e8387885b412977bcae2fff5843aac3ddc"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-trim-v2.png",
+      "sha256": "cb553a14b8749c870295601d2f8f70feefdd3d4a92c4d64900cd84a0357127bf"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-06C-trim-v2.png.import",
+      "sha256": "4033467dbe8b00df311970463f496396f0553fd3242eb7fb98db670e2a6fb000"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07A-registered-v2.png",
+      "sha256": "1a5e3020445992e02964dd939636311123070d79d7ffc56e62824de142f4aab4"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07A-registered-v2.png.import",
+      "sha256": "f45cd6c5f15340ae533a518e960e670fc82ab1db6bd7e9a0233a057fb9ff77aa"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07A-shadow-v2.png",
+      "sha256": "c452d9a2e9a943d20d6c1f4bb67cdd692ddd9fa1ef611fec341fead3c9106d5d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07A-shadow-v2.png.import",
+      "sha256": "873bde4acc18c12041f680745287d99af94622532a268b447a8f31b64c126605"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07B-registered-v2.png",
+      "sha256": "a20737640491c15fda4be78032bc8e3962bdd981bbf538192968aae7988eb58b"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07B-registered-v2.png.import",
+      "sha256": "7e7837edb564afccee87374755711e8bfd4de949a7460a222cc64808f615640d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07B-shadow-v2.png",
+      "sha256": "fb0c92b9afa5a99d287e06ee606725a47643008c4aa7eb4a1ff9f359e1fbf1aa"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07B-shadow-v2.png.import",
+      "sha256": "9bb44e77ac12556b1060c27a072e2b29a687c8992afcb1bbcc5fc2e4ebb39d44"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07C-registered-v2.png",
+      "sha256": "63c58725bf50ffbd315df737f7609cf57ccc22010e503a6a738775e44717294d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07C-registered-v2.png.import",
+      "sha256": "3d0321627c1afa619c09ba53050796de2b7d0f4f0f2e0f009325fdec9cb46f50"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07C-shadow-v2.png",
+      "sha256": "38104789aa6ddf38178c9e3ae94f3a09b127f25cfeb34ff2a15bb4270c8373dc"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/VELVET-07C-shadow-v2.png.import",
+      "sha256": "72d07c1138d0b9002022f75e5fa635ed76966c54a7a4ac2d73511bed303fef94"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-00-H5.png",
+      "sha256": "3c6facde6d35588bdc2ee845455e75320f3a060e7a9a4d0de9c404e2d0204420"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-00-H5.png.import",
+      "sha256": "404210e1ccce70cf53c2c1a7ce574101a4bdad284cef255c715406285131c589"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-01-FP2.png",
+      "sha256": "7369902a3bdd40c370f2dcb62e4541e510c2e7f385b47092be1778a800e79ed0"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-01-FP2.png.import",
+      "sha256": "67ba4f2b3adbd62c7519b695f5c7a9af41f848cfcaeef5e20adff138c1755368"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-02-v1.png",
+      "sha256": "f6407a7040db32972971758276d2e36d32064fe4b19ec44288db638685e7109d"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-02-v1.png.import",
+      "sha256": "e8310858d9e7ef601a06f0527dfb9cfb8ae004deb5b5e6841b1240141961236f"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-03-v1.png",
+      "sha256": "61d5d0024607471a8a1397ebee701d636f23a33afb1219cf2107565e1fd12964"
+    },
+    {
+      "path": "technical/codex-phase-ii/prepared/WISP-03-v1.png.import",
+      "sha256": "8344d6575c81dd0f18535036904acf568a5df21b9a1d263f09c7ea3db9795a9b"
+    },
+    {
+      "path": "technical/codex-phase-ii/review/candidate-contact-sheet.jpg",
+      "sha256": "2a88fa5923e1eabd32de0c6de5650d1264dba00a1d461ce2ba579b0e8df1fdcb"
+    },
+    {
+      "path": "technical/codex-phase-ii/review/velvet-crescent-all24.jpg",
+      "sha256": "c8be926c7712fc5f6fa9ea35873b07bc7b58b438c543735653053ae13017c072"
+    },
+    {
+      "path": "technical/codex-phase-ii/review/velvet-moth-all24.jpg",
+      "sha256": "3f96f2f201a62684283ca32ed12def9ed6952b5312d3747603234e09836e620d"
+    },
+    {
+      "path": "technical/codex-phase-ii/review/velvet-rose-all24.jpg",
+      "sha256": "a06c3d78e55af7cf5aeb6189e1bfafa6b0394343f9b881ac30e17a8d3e336ddd"
+    },
+    {
+      "path": "technical/codex-phase-ii/source/hex-paw-fur/HEX-03-paw-edit-mask.png",
+      "sha256": "9ea2550542f072c20d9dd7b05d387858b9843fbc47527f74f7cc98ae03f78bba"
+    },
+    {
+      "path": "technical/codex-phase-ii/source/hex-paw-fur/HEX-03-paw-fur-native-candidate.png",
+      "sha256": "da643ad1c7429c0fef39026172722a8efc9e3e16a2150f7a29e9f00a1175b219"
+    },
+    {
+      "path": "technical/codex-phase-ii/source/hex-paw-fur/hex-paw-fur-v1.json",
+      "sha256": "4a769fdac4ada4edb23d26d355fbbf89327faab06febdcd6dc3f5164c7455629"
+    },
+    {
+      "path": "technical/codex-phase-ii/source/hex-paw-fur/hex-paw-fur-v1.png",
+      "sha256": "681339376b5520692b3ecb4f764471cb669f52ffd88cfbca1d8fb4b483e928a6"
+    }
+  ],
+  "scope": "Actual prepared PNGs and imports, current-contract adaptations, bounded Hex candidates, retained edit source/masks, provenance and review sheets. No approved originals, Morel mature exports, FP3 promotion, live application integration or final release approval."
+}
