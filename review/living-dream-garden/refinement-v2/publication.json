@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "game_art_commit": "c9281becf457d5a4c201a47f882e65fb2ef72bca",
+  "game_art_branch": "art/morel-outcome-refinement-v2",
+  "exports": [
+    {
+      "name": "moonbloom",
+      "file": "review/living-dream-garden/refinement-v2/MOREL-DG-moonbloom-review-v2.png",
+      "sha256": "487cd930d7478c2040f36e8048461d45a981d2a047967cb7f57df2dc3dd2b796",
+      "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+      "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/study_moonbloom.webp",
+      "source_sha256": "d816d8b14373190382747186cf0bf6ca57ccd1a7c527acca1e87dd58071ed24f",
+      "status": "unapproved artistic review composition;not integration-ready"
+    },
+    {
+      "name": "wildsong",
+      "file": "review/living-dream-garden/refinement-v2/MOREL-DG-wildsong-review-v2.png",
+      "sha256": "f6f9ad5d2738a46361a2de4c38dcd538fd575c51619e83337a49fc3c231b8bc1",
+      "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+      "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/study_wildsong.webp",
+      "source_sha256": "d0423945cc6b3d1646482f12dab2e18a12a8a36d993cdd908bc826f436321112",
+      "status": "unapproved artistic review composition;not integration-ready"
+    },
+    {
+      "name": "crystalroot",
+      "file": "review/living-dream-garden/refinement-v2/MOREL-DG-crystalroot-review-v2.png",
+      "sha256": "8724a9a2da89cba32b564a01b525be395c0834085920287d0b63d383634d6d9b",
+      "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+      "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/study_crystalroot.webp",
+      "source_sha256": "385cf150d6d1924e670ffbefbcd12eedaaa7260d87fb771234579f1e41d470c4",
+      "status": "unapproved artistic review composition;not integration-ready"
+    }
+  ],
+  "approval": "pending individual developer review",
+  "integration_prepared": false
+}
