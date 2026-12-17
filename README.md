@@ -1,7 +1,9 @@
 # Moonburrow artwork
+
+**Wisp development update,December17:**FP3 is approved for development;FP2 remains preserved. [Exact approval andone-position reflection review](review/wisp-lanterns/reflection-v2/README.md). The new reflection/glow remains awaiting review before all3positions are prepared;original Moonwater unchanged.
 Artwork created, reviewed or packaged in the Moonburrow art production and review chats.
 
-- **approved/** — artistically selected source artwork, not necessarily ready for the game. Wisp and Nyx H5 are authoritative masters; FP2 is still their approved story artwork. Selene keeps H4 / FP2. The other masters are unchanged.
+- **approved/** — artistically selected source artwork, not necessarily ready for the game. Wisp and Nyx H5 are authoritative masters; Nyx FP2 remains approved story artwork;Wisp FP3 is now approved for development withFP2 retained (receipt above). Selene keeps H4 / FP2. The other masters are unchanged.
 - **review/** — proposed celestial FP3s, Living Dream Garden candidate originals and contact sheets.
 - **proofs/** — modular compositions and technical review rasters; not a claim of game import or mobile validation.
 - **reference/** and **archive/** — material reference and earlier versions; do not import automatically.

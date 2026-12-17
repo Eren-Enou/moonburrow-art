@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "game_art_commit": "96b7ade0fa4c84c7c17451bfc7a9074073ce1486",
+  "game_art_branch": "art/wisp-reflection-v2",
+  "central_branch": "art/wisp-reflection-v2",
+  "fp3_status": "approved for development;exact receipt in source/approval.json",
+  "effect_status": "one unapproved review study;stop before allthree positions",
+  "runtime_exports": 0,
+  "files": [
+    {
+      "path": "review/wisp-lanterns/reflection-v2/.gitattributes",
+      "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/README.md",
+      "sha256": "d1c68f07a1f6ad7d2ee4f16643d528b03ca6e5c4e66702a626fe6edc2bba6729"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/CLAUDE_HANDOFF.md",
+      "sha256": "f63ebaa7c6d300e1fdb1b979f1010c1722719dec35ddc1103c8a5940cf436689"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/REPORT.md",
+      "sha256": "8721d15cfa90b3d82c86fbe3e2c63fa71542a9f988d85fab551cd6d116a0d763"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/WISP-centre-detail-v2.png",
+      "sha256": "b2cc66fadf40ebf9e05b4c5a7d004310bb21c048b2010774a67ef4b9ef4a1aa3"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/WISP-centre-reflection-before.png",
+      "sha256": "f84de21c23581e90d3692d7cac463263a6cc36bf1c3511ddfec071431b63b227"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/WISP-centre-reflection-review-v2.png",
+      "sha256": "0c68fbac48ebf205d7c9878553f3480a8e9123dc697a1a9e4fb0ae8d3a8958a9"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/WISP-centre-review-363.png",
+      "sha256": "85032ed1bde7a0a001e877e277d72534206b66e83418fec42017b722aaa98d38"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/WISP-centre-review-533.png",
+      "sha256": "c05795888d33344ae27f9df3859ce52204a43b42df354e200921b68f2b6e4835"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/index.html",
+      "sha256": "19a68c4abbdc7a253db2c50e3bc62ba45b1497d07e77178f4e6834ffbf3b75f5"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/reproducibility.json",
+      "sha256": "da438cb00ca68f3b4ad126e4c4ff7ef10094f6dcb2aea35de97f91ea791d9c5c"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/preview/validation.json",
+      "sha256": "5044c88a7567b7c4f15a67bcfbc9465ecd9dd04f631dd9fc26960dcfc40002cb"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/recipes/wisp_reflection_review.py",
+      "sha256": "72a24dd2fd95917d7b2bcc87a8a1805b82f2bc5114188d0da870d1916faeaedd"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/.gdignore",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/approval.json",
+      "sha256": "f5b8dd007da4f6e6034f91b2bc981e4c1ff624adbe56092fc505dd5da10775f0"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/composite-recipe.json",
+      "sha256": "e0697608b842a46e7a5751678a97baef30463320519c61bbc7854da3c1a7c80c"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/generated/reflection-glow-v2.png",
+      "sha256": "637bbf25186c7948032ec3e77de89a2f925b23bb0e3b702bf75169faaba07adf"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/generation.json",
+      "sha256": "09fa43a337a089326b3aee687b72af967896416815d9c51593af03dae28c056a"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/prompt.json",
+      "sha256": "0ec1917ed58cff45f14dbfef27f25bd4c0ea0b303bf553278bca7e4c4fd8f411"
+    },
+    {
+      "path": "review/wisp-lanterns/reflection-v2/source/sources.json",
+      "sha256": "2408ac97122c43a5c8f2674347dbea06181028b2a9482fd2df84783e0c85e8ac"
+    }
+  ]
+}
