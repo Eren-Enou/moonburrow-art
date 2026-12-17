@@ -1,0 +1,2187 @@
+{
+  "date": "2026-12-17",
+  "game_repository": "https://github.com/Eren-Enou/Moonburrow",
+  "game_art_commit": "ada7ce4a746b5462cee3f3a3c26f38825b3f3f3a",
+  "game_art_branch": "art/morel-modular-v2",
+  "central_branch": "technical/morel-modular-v2",
+  "exports": [
+    {
+      "id": "tray",
+      "central_path": "technical/morel-modular-v2/prepared/tray.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/tray.png",
+      "sha256": "27dafd9a33f822d9b0a4a9ff76e0507f9ab1aff7915460a175d51f8b6904ea03",
+      "application_destination": "res://assets/tales/morel_dream/tray.png",
+      "at": [
+        0,
+        0
+      ],
+      "frame": [
+        1280,
+        801
+      ],
+      "layer": 0,
+      "source": {
+        "id": "tray",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "approved/morel/MOREL-04_v2.png",
+        "sha256": "455280936c8f4aa9e80f2306aeb2fc6ebeab5fbb5fe8685978a0c2ac33a81800",
+        "local": ".tools/morel-modular-v2/inputs/tray.png",
+        "source_role": "approved",
+        "approval": "approved original tray",
+        "frame": [
+          1585,
+          992
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "empty",
+      "central_path": "technical/morel-modular-v2/prepared/empty.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/empty.png",
+      "sha256": "f2bb5bbaca678ecad746b1fa5ecfa2c8a81dd18817be19f0187c036d25326317",
+      "application_destination": "res://assets/tales/morel_dream/empty.png",
+      "at": [
+        0,
+        0
+      ],
+      "frame": [
+        1,
+        1
+      ],
+      "layer": 0,
+      "source": null,
+      "role": "transparent renderer sentinel"
+    },
+    {
+      "id": "soil",
+      "central_path": "technical/morel-modular-v2/prepared/soil.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/soil.png",
+      "sha256": "cc6e112b079bd33e6b8967cc171bd764c61f3f024138433b45a0983be4febe54",
+      "application_destination": "res://assets/tales/morel_dream/soil.png",
+      "at": [
+        442,
+        437
+      ],
+      "frame": [
+        396,
+        108
+      ],
+      "layer": 10,
+      "source": {
+        "id": "soil",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/soil.webp",
+        "sha256": "eb820896f0bdbbd4807acf2d8a21f65f8140c85278c0aacbae5e47166818447d",
+        "local": ".tools/morel-modular-v2/inputs/soil.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "lichen",
+      "central_path": "technical/morel-modular-v2/prepared/lichen.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/lichen.png",
+      "sha256": "ad94b207781d0c50b4fd1d335d69890d6749d7a6ffd072041d3070472d83a78a",
+      "application_destination": "res://assets/tales/morel_dream/lichen.png",
+      "at": [
+        490,
+        451
+      ],
+      "frame": [
+        300,
+        94
+      ],
+      "layer": 10,
+      "source": {
+        "id": "lichen",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/lichen.webp",
+        "sha256": "267e85007bf446b97208986d3add66ee9d91ca6c097c105bb80e048ab5299c78",
+        "local": ".tools/morel-modular-v2/inputs/lichen.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "leaf",
+      "central_path": "technical/morel-modular-v2/prepared/leaf.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/leaf.png",
+      "sha256": "effa11972a86c6d3460ded19daabb8ae7ad63c935d34956d4e99a7c9c7ee8a44",
+      "application_destination": "res://assets/tales/morel_dream/leaf.png",
+      "at": [
+        335,
+        303
+      ],
+      "frame": [
+        220,
+        111
+      ],
+      "layer": 30,
+      "source": {
+        "id": "leaf",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/leaf.webp",
+        "sha256": "29a875306ce541fe8a0bcce9190c8e34e7bdfbf6b52d0fc4ba83d246ce445f0b",
+        "local": ".tools/morel-modular-v2/inputs/leaf.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "leaf-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/leaf-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/leaf-shadow.png",
+      "sha256": "0c4efdc658ccf9c43ee9d71ba76c2ccfbf36af1d0e9402cdbca2ab8caab5faa0",
+      "application_destination": "res://assets/tales/morel_dream/leaf-shadow.png",
+      "at": [
+        353,
+        375
+      ],
+      "frame": [
+        183,
+        38
+      ],
+      "layer": 29,
+      "source": {
+        "id": "leaf",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/leaf.webp",
+        "sha256": "29a875306ce541fe8a0bcce9190c8e34e7bdfbf6b52d0fc4ba83d246ce445f0b",
+        "local": ".tools/morel-modular-v2/inputs/leaf.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "bark",
+      "central_path": "technical/morel-modular-v2/prepared/bark.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/bark.png",
+      "sha256": "d691f0a6068236bf7c094d11b39bba60ce17ed078286215584f421f68a1599e3",
+      "application_destination": "res://assets/tales/morel_dream/bark.png",
+      "at": [
+        326,
+        292
+      ],
+      "frame": [
+        235,
+        132
+      ],
+      "layer": 30,
+      "source": {
+        "id": "bark",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/bark.webp",
+        "sha256": "f38a756f1af0ebf8489d212e966c7da9cc35cf52c4bb6889f076dfb5676ad584",
+        "local": ".tools/morel-modular-v2/inputs/bark.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "bark-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/bark-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/bark-shadow.png",
+      "sha256": "4867e4ea32f1ca2eaea1a013d2f46b029556a5c56b6e1813eb95ba9a27405d52",
+      "application_destination": "res://assets/tales/morel_dream/bark-shadow.png",
+      "at": [
+        346,
+        387
+      ],
+      "frame": [
+        194,
+        38
+      ],
+      "layer": 29,
+      "source": {
+        "id": "bark",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/bark.webp",
+        "sha256": "f38a756f1af0ebf8489d212e966c7da9cc35cf52c4bb6889f076dfb5676ad584",
+        "local": ".tools/morel-modular-v2/inputs/bark.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "stones",
+      "central_path": "technical/morel-modular-v2/prepared/stones.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/stones.png",
+      "sha256": "99efd276c315ce2520007860f494468623f0c04c91b4cbd81a40e33d3c99be0d",
+      "application_destination": "res://assets/tales/morel_dream/stones.png",
+      "at": [
+        800,
+        427
+      ],
+      "frame": [
+        99,
+        76
+      ],
+      "layer": 70,
+      "source": {
+        "id": "stones",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/stones.webp",
+        "sha256": "acfddfdf650bdcf01b070dfff6d98f9e043ffb6c0979341556ccf2b22dd9aa90",
+        "local": ".tools/morel-modular-v2/inputs/stones.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "stones-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/stones-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/stones-shadow.png",
+      "sha256": "2685ebf54bc90940f0cbcd1a62ae0c24840f1ded4f069f2771be26ebe791ba34",
+      "application_destination": "res://assets/tales/morel_dream/stones-shadow.png",
+      "at": [
+        803,
+        470
+      ],
+      "frame": [
+        92,
+        38
+      ],
+      "layer": 69,
+      "source": {
+        "id": "stones",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/stones.webp",
+        "sha256": "acfddfdf650bdcf01b070dfff6d98f9e043ffb6c0979341556ccf2b22dd9aa90",
+        "local": ".tools/morel-modular-v2/inputs/stones.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "flowers",
+      "central_path": "technical/morel-modular-v2/prepared/flowers.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/flowers.png",
+      "sha256": "b3db00c1b519c99afb46e019c25f15082bf4d16006f542c56a17caa13169a998",
+      "application_destination": "res://assets/tales/morel_dream/flowers.png",
+      "at": [
+        790,
+        416
+      ],
+      "frame": [
+        112,
+        85
+      ],
+      "layer": 70,
+      "source": {
+        "id": "flowers",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/flowers.webp",
+        "sha256": "95b77f64c92b4bc85d251c298441b5d7b3a950df745babcb319b93789bb5561a",
+        "local": ".tools/morel-modular-v2/inputs/flowers.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "flowers-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/flowers-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/flowers-shadow.png",
+      "sha256": "e32d1f5c2261994d70547b888fc5ecd3d0334208e09e204a9d29357a012e0850",
+      "application_destination": "res://assets/tales/morel_dream/flowers-shadow.png",
+      "at": [
+        794,
+        466
+      ],
+      "frame": [
+        103,
+        38
+      ],
+      "layer": 69,
+      "source": {
+        "id": "flowers",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/flowers.webp",
+        "sha256": "95b77f64c92b4bc85d251c298441b5d7b3a950df745babcb319b93789bb5561a",
+        "local": ".tools/morel-modular-v2/inputs/flowers.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "amethyst",
+      "central_path": "technical/morel-modular-v2/prepared/amethyst.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/amethyst.png",
+      "sha256": "e8172215175cb55ee49d146198154b752eb3f4e6a72ae4637501d88cfd70ce9c",
+      "application_destination": "res://assets/tales/morel_dream/amethyst.png",
+      "at": [
+        798,
+        423
+      ],
+      "frame": [
+        105,
+        78
+      ],
+      "layer": 70,
+      "source": {
+        "id": "amethyst",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/amethyst.webp",
+        "sha256": "cea935df79f50f92b6108132684bf9126c33097c17c8fc21c31a64d99f2757c6",
+        "local": ".tools/morel-modular-v2/inputs/amethyst.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "amethyst-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/amethyst-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/amethyst-shadow.png",
+      "sha256": "abd61499da6c61dd6afe851747f6846675a93479c006494bdb7c4825890ac907",
+      "application_destination": "res://assets/tales/morel_dream/amethyst-shadow.png",
+      "at": [
+        802,
+        465
+      ],
+      "frame": [
+        97,
+        38
+      ],
+      "layer": 69,
+      "source": {
+        "id": "amethyst",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/amethyst.webp",
+        "sha256": "cea935df79f50f92b6108132684bf9126c33097c17c8fc21c31a64d99f2757c6",
+        "local": ".tools/morel-modular-v2/inputs/amethyst.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "dormant",
+      "central_path": "technical/morel-modular-v2/prepared/dormant.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/dormant.png",
+      "sha256": "d5fa05d7796ed5a676c79eb769e4da84958e8418c7f942a980672535ba0158b7",
+      "application_destination": "res://assets/tales/morel_dream/dormant.png",
+      "at": [
+        610,
+        455
+      ],
+      "frame": [
+        60,
+        50
+      ],
+      "layer": 50,
+      "source": {
+        "id": "dormant",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/dormant.webp",
+        "sha256": "4fc4cab61e7b44e051319011a425131f0dbb3ac232e12b5135b26b0a53f562b1",
+        "local": ".tools/morel-modular-v2/inputs/dormant.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "dormant-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/dormant-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/dormant-shadow.png",
+      "sha256": "569b08cf79ceffc10a3a14a2a5f232d145c50a2468b1095fd936cc6aa785ab37",
+      "application_destination": "res://assets/tales/morel_dream/dormant-shadow.png",
+      "at": [
+        607,
+        474
+      ],
+      "frame": [
+        65,
+        38
+      ],
+      "layer": 49,
+      "source": {
+        "id": "dormant",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/dormant.webp",
+        "sha256": "4fc4cab61e7b44e051319011a425131f0dbb3ac232e12b5135b26b0a53f562b1",
+        "local": ".tools/morel-modular-v2/inputs/dormant.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "emerge",
+      "central_path": "technical/morel-modular-v2/prepared/emerge.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/emerge.png",
+      "sha256": "456f1a3968550e550fdbbe6680187b7e6c105c6db1bd6b8a9b087d1b2131abbd",
+      "application_destination": "res://assets/tales/morel_dream/emerge.png",
+      "at": [
+        594,
+        378
+      ],
+      "frame": [
+        92,
+        127
+      ],
+      "layer": 50,
+      "source": {
+        "id": "emerge",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/emerge.webp",
+        "sha256": "70a707aa7e0d5e0fa3827564dcaa5ca995d37698ab2c02850eaf120126a6caf1",
+        "local": ".tools/morel-modular-v2/inputs/emerge.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "emerge-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/emerge-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/emerge-shadow.png",
+      "sha256": "ef3475ff2f4533139d0550ea151f86ca838d82a9abe1b38400e8d56768f4a55e",
+      "application_destination": "res://assets/tales/morel_dream/emerge-shadow.png",
+      "at": [
+        597,
+        471
+      ],
+      "frame": [
+        86,
+        38
+      ],
+      "layer": 49,
+      "source": {
+        "id": "emerge",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/emerge.webp",
+        "sha256": "70a707aa7e0d5e0fa3827564dcaa5ca995d37698ab2c02850eaf120126a6caf1",
+        "local": ".tools/morel-modular-v2/inputs/emerge.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "develop",
+      "central_path": "technical/morel-modular-v2/prepared/develop.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/develop.png",
+      "sha256": "b22f03ef36f709317aecd689b5e92b00cefd6a0473d309e928202d340d25d476",
+      "application_destination": "res://assets/tales/morel_dream/develop.png",
+      "at": [
+        565,
+        332
+      ],
+      "frame": [
+        150,
+        173
+      ],
+      "layer": 50,
+      "source": {
+        "id": "develop",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/develop.webp",
+        "sha256": "08b89053a23efdeb3c435aab36955ad59fa27a3a89f57f3e16bf396d46ecc0f5",
+        "local": ".tools/morel-modular-v2/inputs/develop.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "develop-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/develop-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/develop-shadow.png",
+      "sha256": "9adc7ff1405163531051325ddd9fd8c312b5f6722713e9a76d4fce8b63328c5d",
+      "application_destination": "res://assets/tales/morel_dream/develop-shadow.png",
+      "at": [
+        574,
+        469
+      ],
+      "frame": [
+        130,
+        38
+      ],
+      "layer": 49,
+      "source": {
+        "id": "develop",
+        "source_revision": "b4ef7109b47a780e8b32f5ea19939dc84cc1e268",
+        "source_path": "proofs/living-dream-garden/proofs/assets/tales/morel_dream/develop.webp",
+        "sha256": "08b89053a23efdeb3c435aab36955ad59fa27a3a89f57f3e16bf396d46ecc0f5",
+        "local": ".tools/morel-modular-v2/inputs/develop.webp",
+        "source_role": "proofs",
+        "approval": "candidate/proof habitat or growth component reused for this authorized technical preparation;not newly artistically approved",
+        "frame": [
+          1280,
+          800
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "moonbloom",
+      "central_path": "technical/morel-modular-v2/prepared/moonbloom.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/moonbloom.png",
+      "sha256": "5aafddf0b78239b176bd400aa7bbba6afa6c9a78809bd2c154a0bd14762d841c",
+      "application_destination": "res://assets/tales/morel_dream/moonbloom.png",
+      "at": [
+        476,
+        218
+      ],
+      "frame": [
+        328,
+        306
+      ],
+      "layer": 50,
+      "source": {
+        "id": "moonbloom",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-moonbloom-review-v2.png",
+        "sha256": "487cd930d7478c2040f36e8048461d45a981d2a047967cb7f57df2dc3dd2b796",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-moonbloom-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "moonbloom-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/moonbloom-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/moonbloom-shadow.png",
+      "sha256": "15c1bd8fb79fc63896cdfbbcd926a50667a29ec79be5f46c885d0bdf9f72323e",
+      "application_destination": "res://assets/tales/morel_dream/moonbloom-shadow.png",
+      "at": [
+        506,
+        503
+      ],
+      "frame": [
+        267,
+        38
+      ],
+      "layer": 40,
+      "source": {
+        "id": "moonbloom",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-moonbloom-review-v2.png",
+        "sha256": "487cd930d7478c2040f36e8048461d45a981d2a047967cb7f57df2dc3dd2b796",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-moonbloom-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "wildsong",
+      "central_path": "technical/morel-modular-v2/prepared/wildsong.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/wildsong.png",
+      "sha256": "09fc5abf1731bb09d993f20976de2c8fae83fe71b1c0590d534879d07ccef2d6",
+      "application_destination": "res://assets/tales/morel_dream/wildsong.png",
+      "at": [
+        468,
+        218
+      ],
+      "frame": [
+        345,
+        308
+      ],
+      "layer": 50,
+      "source": {
+        "id": "wildsong",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-wildsong-review-v2.png",
+        "sha256": "f6f9ad5d2738a46361a2de4c38dcd538fd575c51619e83337a49fc3c231b8bc1",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-wildsong-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "wildsong-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/wildsong-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/wildsong-shadow.png",
+      "sha256": "04b9e82e63f1ec4d4b270fd831737adf8428af764d57e8955dead4a651d335f0",
+      "application_destination": "res://assets/tales/morel_dream/wildsong-shadow.png",
+      "at": [
+        500,
+        505
+      ],
+      "frame": [
+        280,
+        38
+      ],
+      "layer": 40,
+      "source": {
+        "id": "wildsong",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-wildsong-review-v2.png",
+        "sha256": "f6f9ad5d2738a46361a2de4c38dcd538fd575c51619e83337a49fc3c231b8bc1",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-wildsong-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "crystalroot",
+      "central_path": "technical/morel-modular-v2/prepared/crystalroot.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/crystalroot.png",
+      "sha256": "4e1206a6c9c3e2c1760cb7619873ac46755993939ef8ea0767d02ea0e33c0417",
+      "application_destination": "res://assets/tales/morel_dream/crystalroot.png",
+      "at": [
+        504,
+        245
+      ],
+      "frame": [
+        265,
+        280
+      ],
+      "layer": 50,
+      "source": {
+        "id": "crystalroot",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-crystalroot-review-v2.png",
+        "sha256": "8724a9a2da89cba32b564a01b525be395c0834085920287d0b63d383634d6d9b",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-crystalroot-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "painted component"
+    },
+    {
+      "id": "crystalroot-shadow",
+      "central_path": "technical/morel-modular-v2/prepared/crystalroot-shadow.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/crystalroot-shadow.png",
+      "sha256": "dc3a8be0d32d9faf02003e074fe052cc1d2272a2718e126f5e23e2db4565a0dc",
+      "application_destination": "res://assets/tales/morel_dream/crystalroot-shadow.png",
+      "at": [
+        527,
+        504
+      ],
+      "frame": [
+        218,
+        38
+      ],
+      "layer": 40,
+      "source": {
+        "id": "crystalroot",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-crystalroot-review-v2.png",
+        "sha256": "8724a9a2da89cba32b564a01b525be395c0834085920287d0b63d383634d6d9b",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-crystalroot-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "contact shadow"
+    },
+    {
+      "id": "moonbloom-ground-light",
+      "central_path": "technical/morel-modular-v2/prepared/moonbloom-ground-light.png",
+      "game_art_path": "assets/art-prepared/morel-modular-v2/moonbloom-ground-light.png",
+      "sha256": "cf1330002c2fb8ec9a223d6b858f130c01fa6a404489f83666e2bdee11301646",
+      "application_destination": "res://assets/tales/morel_dream/moonbloom-ground-light.png",
+      "at": [
+        600,
+        483
+      ],
+      "frame": [
+        150,
+        65
+      ],
+      "layer": 45,
+      "source": {
+        "id": "moonbloom",
+        "source_revision": "e993d2cd8b9a07d9c153dd80dc8debc93f40ad22",
+        "source_path": "review/living-dream-garden/refinement-v2/MOREL-DG-moonbloom-review-v2.png",
+        "sha256": "487cd930d7478c2040f36e8048461d45a981d2a047967cb7f57df2dc3dd2b796",
+        "local": "art-source/morel-refinement-v2/revisions/MOREL-DG-moonbloom-review-v2.png",
+        "source_role": "development-approved refined outcome",
+        "approval": "developer approved all three revised outcomes for development in this session;not final release approval",
+        "frame": [
+          1586,
+          992
+        ]
+      },
+      "role": "localized illumination"
+    }
+  ],
+  "files": [
+    {
+      "path": "technical/morel-modular-v2/prepared/amethyst-shadow.png",
+      "sha256": "abd61499da6c61dd6afe851747f6846675a93479c006494bdb7c4825890ac907"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/amethyst-shadow.png.import",
+      "sha256": "a2a649c9236f990a59c9735fcd0094fe8d22e0d0887dd583e0cadfd935641424"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/amethyst.png",
+      "sha256": "e8172215175cb55ee49d146198154b752eb3f4e6a72ae4637501d88cfd70ce9c"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/amethyst.png.import",
+      "sha256": "b1c8789070b6432b642785823e59f0f24ba03d5fd6543a81424425305441b566"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/bark-shadow.png",
+      "sha256": "4867e4ea32f1ca2eaea1a013d2f46b029556a5c56b6e1813eb95ba9a27405d52"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/bark-shadow.png.import",
+      "sha256": "ca687d22849ae06434e475e3edc23c75615ace95b976e5878e14aa7dcff32e14"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/bark.png",
+      "sha256": "d691f0a6068236bf7c094d11b39bba60ce17ed078286215584f421f68a1599e3"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/bark.png.import",
+      "sha256": "0994cc2babf515968b8ab689567a32d005d471ce4a52420f81f9b91fdbbcf0ad"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/crystalroot-shadow.png",
+      "sha256": "dc3a8be0d32d9faf02003e074fe052cc1d2272a2718e126f5e23e2db4565a0dc"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/crystalroot-shadow.png.import",
+      "sha256": "214893cb21f648e0369af3f31cde7862d730a114cab9e9f8f0fca5144d6b52c8"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/crystalroot.png",
+      "sha256": "4e1206a6c9c3e2c1760cb7619873ac46755993939ef8ea0767d02ea0e33c0417"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/crystalroot.png.import",
+      "sha256": "b16350af0da97c09fa6924dae8e115e8967ef29d6f21190ba3478d64a3d52d53"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/develop-shadow.png",
+      "sha256": "9adc7ff1405163531051325ddd9fd8c312b5f6722713e9a76d4fce8b63328c5d"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/develop-shadow.png.import",
+      "sha256": "e740b37cfe36fcd692991ccea9f1465b5eb2cef5965f652cafda761b1e31bbbb"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/develop.png",
+      "sha256": "b22f03ef36f709317aecd689b5e92b00cefd6a0473d309e928202d340d25d476"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/develop.png.import",
+      "sha256": "1b04643d6df00b4de9695d26b103e272d91261ea8cab3807bab41f8d824bce48"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/dormant-shadow.png",
+      "sha256": "569b08cf79ceffc10a3a14a2a5f232d145c50a2468b1095fd936cc6aa785ab37"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/dormant-shadow.png.import",
+      "sha256": "2b508976f6e21044fa7009b7e8a59f07d5fc290adb489d4439423037e19da7b5"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/dormant.png",
+      "sha256": "d5fa05d7796ed5a676c79eb769e4da84958e8418c7f942a980672535ba0158b7"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/dormant.png.import",
+      "sha256": "aa25b2d1151085fcb7965e0654fe7421ae18a2d94e83eac69457222381bbc120"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/emerge-shadow.png",
+      "sha256": "ef3475ff2f4533139d0550ea151f86ca838d82a9abe1b38400e8d56768f4a55e"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/emerge-shadow.png.import",
+      "sha256": "ce7afb56fdafa5a046e86c39326ae9fa7feba57c3aba3fd1437a5635abbc87ea"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/emerge.png",
+      "sha256": "456f1a3968550e550fdbbe6680187b7e6c105c6db1bd6b8a9b087d1b2131abbd"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/emerge.png.import",
+      "sha256": "0fbffb28197ecbf897d036772c3b6cfb4cd7273497c0c6257b378f0ffa8bb9cf"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/empty.png",
+      "sha256": "f2bb5bbaca678ecad746b1fa5ecfa2c8a81dd18817be19f0187c036d25326317"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/empty.png.import",
+      "sha256": "a85d46adc48e9de843205c8988e12f626ce369accbd7648b61a54e583745d7fe"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/flowers-shadow.png",
+      "sha256": "e32d1f5c2261994d70547b888fc5ecd3d0334208e09e204a9d29357a012e0850"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/flowers-shadow.png.import",
+      "sha256": "baa38a31ec6b6138dcf8facfcff9d27ce27631f5b4cc4787f6cebaa5d78cd3fb"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/flowers.png",
+      "sha256": "b3db00c1b519c99afb46e019c25f15082bf4d16006f542c56a17caa13169a998"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/flowers.png.import",
+      "sha256": "a7a0bb0dd3827057b9877de09ac005dc2e92fa3419ddfaa19bb7cc54d0aff852"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/leaf-shadow.png",
+      "sha256": "0c4efdc658ccf9c43ee9d71ba76c2ccfbf36af1d0e9402cdbca2ab8caab5faa0"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/leaf-shadow.png.import",
+      "sha256": "32cf1b651525d2ad53d1ff8cf94f9deb4b4c33647dac5918d6e542184891a3c4"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/leaf.png",
+      "sha256": "effa11972a86c6d3460ded19daabb8ae7ad63c935d34956d4e99a7c9c7ee8a44"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/leaf.png.import",
+      "sha256": "dccb4d6899281e8c231ef8f15c88727f91f60eda695f7cba2b38d03b15d44ee8"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/lichen.png",
+      "sha256": "ad94b207781d0c50b4fd1d335d69890d6749d7a6ffd072041d3070472d83a78a"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/lichen.png.import",
+      "sha256": "1d9df5732fb347cab5e33369e3e74ed2f1f5d7f820ceff05d720e3208490285d"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom-ground-light.png",
+      "sha256": "cf1330002c2fb8ec9a223d6b858f130c01fa6a404489f83666e2bdee11301646"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom-ground-light.png.import",
+      "sha256": "de7aff16bd1a2d59c64901f7943a75a102b5356ad6c3186e23ab59eef5486851"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom-shadow.png",
+      "sha256": "15c1bd8fb79fc63896cdfbbcd926a50667a29ec79be5f46c885d0bdf9f72323e"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom-shadow.png.import",
+      "sha256": "25517ae0fecd4ae0dc07948cdfc8fb2cacfff3e91266f918faa7c28fd7978912"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom.png",
+      "sha256": "5aafddf0b78239b176bd400aa7bbba6afa6c9a78809bd2c154a0bd14762d841c"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/moonbloom.png.import",
+      "sha256": "43e802430d1bc5d1bcf7e9510d803d6e63f052f2c27214c14606677715000315"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/soil.png",
+      "sha256": "cc6e112b079bd33e6b8967cc171bd764c61f3f024138433b45a0983be4febe54"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/soil.png.import",
+      "sha256": "97c81b826a63c59eaba3a41d728570411b0a8bd61ffa3bb0298481f06d5eb86e"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/stones-shadow.png",
+      "sha256": "2685ebf54bc90940f0cbcd1a62ae0c24840f1ded4f069f2771be26ebe791ba34"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/stones-shadow.png.import",
+      "sha256": "2039778585788e1f63e0fd91b3e421eb54cb47422aba5c752c1506f6764854db"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/stones.png",
+      "sha256": "99efd276c315ce2520007860f494468623f0c04c91b4cbd81a40e33d3c99be0d"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/stones.png.import",
+      "sha256": "1c3c08f6b871f7d567c0d0318a90ae3800ecf2eafaf86b1c0c4514d8d2ab9975"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/tray.png",
+      "sha256": "27dafd9a33f822d9b0a4a9ff76e0507f9ab1aff7915460a175d51f8b6904ea03"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/tray.png.import",
+      "sha256": "9e591dca2a7f16e085c759cb13a33160d20597df4d103bc7e102b54afb98db0f"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/wildsong-shadow.png",
+      "sha256": "04b9e82e63f1ec4d4b270fd831737adf8428af764d57e8955dead4a651d335f0"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/wildsong-shadow.png.import",
+      "sha256": "7cf63b7b84390fd520b7136457af724742e0514418ba3b991b6ccc233578c687"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/wildsong.png",
+      "sha256": "09fc5abf1731bb09d993f20976de2c8fae83fe71b1c0590d534879d07ccef2d6"
+    },
+    {
+      "path": "technical/morel-modular-v2/prepared/wildsong.png.import",
+      "sha256": "d84fb6d875da15c8f3c9af2430bb2dfaec6d9e98aaf3fbee1b2b8a3b8dd1cd13"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/CLAUDE_HANDOFF.md",
+      "sha256": "c3fe9ed2b6ff9f7eaab446d94c9c66df6f0ee9a0e53d0c3c03d1d7d7779aa933"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/REPORT.md",
+      "sha256": "7fbc1ba83488ccc6892aca15292fdb64c74885b5363ee0cfa7c7b0f83215a3ec"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-crystalroot.jpg",
+      "sha256": "b868a0200075fddb392d54c086228db8e237bbbeabbfdca4fc07f75f1c99f595"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-develop.jpg",
+      "sha256": "5483b4580541f5d93783de3a8831bc8394f46a745da71e5e4b10038ab1e6bde0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-dormant.jpg",
+      "sha256": "44e475464888fa84f6d1af56327d23dd902eef3790bb505d93de5bc3023c226d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-emerge.jpg",
+      "sha256": "89293df8c4d1e0d7b2da25b119bf7398f871c7aafafdd453beb0f63384bd03bd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-moonbloom.jpg",
+      "sha256": "9a80955281c11af3301b54be26324a16f1fcd62b4069ea9cc9faf5fea8a52f83"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/all27-wildsong.jpg",
+      "sha256": "1157c991e1db00502b7aa930c2ae96939cda313322e11df01fb350429663e557"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/assets.json",
+      "sha256": "8a7ffcd0c707102e6c27520f75a7e0886f7a1209ebbc269824e9d9f9f8a4063d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations.json",
+      "sha256": "f773a588e3d562fb4cb5e5e063fd612149496b6dc0b511f01d90eca81fcb85f8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__amethyst__crystalroot.jpg",
+      "sha256": "a4cfcc91a74d0d3608a8852e27e4535bb93a2d583f06d8db827d8a9d585f91c7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__amethyst__moonbloom.jpg",
+      "sha256": "b64944302557ac6b1f03b4b899eec4594b9404586cee5c4cefb75c7fa43e95f8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__amethyst__wildsong.jpg",
+      "sha256": "5b56eff51df2e3207378c73177c2a416e2b7d85101cad3a245534430ca75f516"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__flowers__crystalroot.jpg",
+      "sha256": "1c289ee6360bf64f6465b58808cc65941ca2474e18f8e3ff38767be76891081c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__flowers__moonbloom.jpg",
+      "sha256": "2e91f8f23970ff9fccb3c8ae0b3efb6ba226d2a70223804885148c8d676c6e82"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__flowers__wildsong.jpg",
+      "sha256": "60996aea3e6ef3d7f71e0b2e854ec3ab4687e0fd29b1c5e8e754033cb0f3f4a2"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__stones__crystalroot.jpg",
+      "sha256": "036cd09523b03aabdea9c9b2cf7bb5671031f2e9f0976bddf405cfbf54048861"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__stones__moonbloom.jpg",
+      "sha256": "fee1add4d69d3eb62d6d23dd23bcb388a55b6d795a3749ff9310c40a3290541d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__bark__stones__wildsong.jpg",
+      "sha256": "15d979d100fef2b2b4a610bab2ac2686749ce4400670195eb98a4b20f43c7578"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__amethyst__crystalroot.jpg",
+      "sha256": "479762f5de244b28cec49873b35f15591b3f9e6fb0a382907bddb479e19fed95"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__amethyst__moonbloom.jpg",
+      "sha256": "bc5f95be05ce8f07d2d0d3e1e140f45eca6a2f5c86e4208be7ec8551dd0638d8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__amethyst__wildsong.jpg",
+      "sha256": "f313db0ec909d472653b7ea8d16ccf9d25d95f807fcb0542ec5ad3759101f98b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__flowers__crystalroot.jpg",
+      "sha256": "93b8ead3a6016acdfce1d825490bc84d71a939bc3cce60a447c24937dfeeacea"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__flowers__moonbloom.jpg",
+      "sha256": "31e3e1eab3e74ca3a1fceb6a0b6fe917678dd46d8e6759f4b3503c6322bc5a84"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__flowers__wildsong.jpg",
+      "sha256": "41980524432a2a66fc4ba1f3dbd21cffa0acde26e5d0c5ac434ee9cac523453a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__stones__crystalroot.jpg",
+      "sha256": "b4c601e742900d99bda460a863fc09cc2945be2c809c5b1312eb79ced7808f73"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__stones__moonbloom.jpg",
+      "sha256": "a61e60355de15c9d1185424b627c1f623073678da59203532a47d4cdc6dc9d70"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__leaf__stones__wildsong.jpg",
+      "sha256": "f48165a33b406df4b922e36b5668d1922daa56594469a9960cf64e2ac210dcfa"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__amethyst__crystalroot.jpg",
+      "sha256": "2c3ab74161756fecb5028192cdf89a53d31e6162980c217edccf4ada82311817"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__amethyst__moonbloom.jpg",
+      "sha256": "671b991b9c174c32bd03d13a0a2be77a6cfc7f75a7e56ed3709c1b7a7a4eef33"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__amethyst__wildsong.jpg",
+      "sha256": "036d96ccef6c667240e52a134cc7aa6cb6904aa258c980c99b592209b91f4690"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__flowers__crystalroot.jpg",
+      "sha256": "b39ff601fb8bc42da334d3e62f85dcb90058f194d7ca991a427c7e7e3c8fc01b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__flowers__moonbloom.jpg",
+      "sha256": "bffbb8790cbdf2cca0797a3198746604369b30c0ecf4c0c14ecd6ec0f1095e2f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__flowers__wildsong.jpg",
+      "sha256": "20842bfd3430019fa8c03c2357237a7b3400ba02f5a4e7a138fc42fe0d4e247f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__stones__crystalroot.jpg",
+      "sha256": "79ec202c2f13c65955d4076d4eaf35fa5a294baa7acf328d20c272b77bc9141f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__stones__moonbloom.jpg",
+      "sha256": "77f8b1579f016fe67c38598281faf89f2899bb59566ef5069d41f83faa0cc891"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/lichen__open__stones__wildsong.jpg",
+      "sha256": "79aa8c43f31bcd88db3235774b3d3ee59d01b135eaf4ab0f9056e75fbb5a9f24"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__amethyst__crystalroot.jpg",
+      "sha256": "82ce10d4a6ba560c91254eaaa41e4ec6b5db854915f14efab12264615d6af9be"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__amethyst__moonbloom.jpg",
+      "sha256": "81d7dad5a9bd4c6e2f9ea46cdd774c70f9e60e99f04a95988bdc418a22c763b8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__amethyst__wildsong.jpg",
+      "sha256": "0ee0fccd18d83f3fdf58efeacfe245725891c01be6c5c06ce4fd93a3769d3835"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__flowers__crystalroot.jpg",
+      "sha256": "96fb413ba25a6a8ec573c1651ae0d76dd1eb0dce6c71ce522b4c961b13dcea46"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__flowers__moonbloom.jpg",
+      "sha256": "d0a51d36ca60ea6e471c7d90ff57b189264ab0fbfa8e16758d2a50034dfa9236"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__flowers__wildsong.jpg",
+      "sha256": "9a6db5b9ba3381cf88beddb631bf08c9b8ed787078ef1fb056d760eab6beada5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__stones__crystalroot.jpg",
+      "sha256": "41b88c7a9319701a0a23bc83392726d1df2668d841054a5036f6917754e992bd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__stones__moonbloom.jpg",
+      "sha256": "e59e248c5c16aadc8d6db735517efe7efe1d5d541c3a2a1371ffd9c3e83bbfd9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__bark__stones__wildsong.jpg",
+      "sha256": "edec5e0d849160a331e8f46326320dd7b3b20c8d73564d038bb305249b8830f6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__amethyst__crystalroot.jpg",
+      "sha256": "0891785803415138f0ee0e41d4d355edc6c210548fb73c9fb8db13449fa5f086"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__amethyst__moonbloom.jpg",
+      "sha256": "cca2c8c1472d615a1ead2b0ffbf92beab15afcace81f365854898808353da1b5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__amethyst__wildsong.jpg",
+      "sha256": "824a913a8e9c107326fe060b629a852f923f396f3ce86a0fee3b5d3789f0d8ca"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__flowers__crystalroot.jpg",
+      "sha256": "5c4e0473870f893fc6fa90c21b5799f944a06bee7d18c3e4cafe39203d2d7e4b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__flowers__moonbloom.jpg",
+      "sha256": "06f6f15d9de133116fc4510aff73e3c951e8eccea6ae0a83642c43832a32fbac"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__flowers__wildsong.jpg",
+      "sha256": "8abb0b2821d61b46fc1448673f76b0e282e4bf08ae4c736e7d30d24cdfa1b020"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__stones__crystalroot.jpg",
+      "sha256": "1e7b9493e70138ec093a8df0e664c02c8d7ff89d0d00d712fd5369812f3fb96f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__stones__moonbloom.jpg",
+      "sha256": "3c3403d8734b3c6c9d734f74d262bd1c1684ca151c794e64917076bbeb02a8bd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__leaf__stones__wildsong.jpg",
+      "sha256": "cb21dccf01b59fca3e99992869bbeffcd80a367d72c13780815ac4a48155529a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__amethyst__crystalroot.jpg",
+      "sha256": "59948443f6ed86d079889ca38b8ee36bcc0ca0a4866f7a515e624c8ccd91969d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__amethyst__moonbloom.jpg",
+      "sha256": "6dea55b79cf5d2c683891069e9d8dd18680c1f21072de846864bae280edb2701"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__amethyst__wildsong.jpg",
+      "sha256": "fe1bf1357e3fe6a62bbe2d0c6951cad60845699c27abd1ab84048fc8ee2fd178"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__flowers__crystalroot.jpg",
+      "sha256": "7db0d64e741cdfd62cae7abb7c62634cdca61954e3edc3cf77e5deebfb94ca95"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__flowers__moonbloom.jpg",
+      "sha256": "792708062e76d5e1b8623b2e3f05b12fe0aa6bd06b72769028e33eadf2875c4c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__flowers__wildsong.jpg",
+      "sha256": "8421d925012522f294a50bca8643784274c81a5fc95632867b7cc70b9d7a13f7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__stones__crystalroot.jpg",
+      "sha256": "1a0cd343ed8dfbf483777b3b946952526c5028b5c19699e7c36bd8cc1bf4a2d5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__stones__moonbloom.jpg",
+      "sha256": "8131b9099cd176eb71d17f8eb990036e533e9dba7e4d3001f5e6d74ecd220f9f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/moss__open__stones__wildsong.jpg",
+      "sha256": "bcbfccf10917d7f774d7c34c85c36424b7a6f0d36ff25c7c1a6fefec2d1b6c45"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__amethyst__crystalroot.jpg",
+      "sha256": "2c1a8ea9c3b22547a5d48b53a56fd6d0af7e49346b0fbd993e99753f18c2a03d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__amethyst__moonbloom.jpg",
+      "sha256": "bce49cc5c972434bb4b27f613bbe9a4c4a2b64f10e0b5fd98a7428543ab5ecdd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__amethyst__wildsong.jpg",
+      "sha256": "0b0134d31e2cf0ced7ce69e5f7aca06c73cd05daac534730e251732281941ec6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__flowers__crystalroot.jpg",
+      "sha256": "ae32534b26cf5b8d6dbaaeffddbe724f85e78dea8bdd53fd1ed2a8c180c9eab6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__flowers__moonbloom.jpg",
+      "sha256": "f74766084b0eead63221e705b41e0725e256bbc7c5c16228b674d70a64335eaf"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__flowers__wildsong.jpg",
+      "sha256": "71f68c6602b82684454be69ec896d2a01c48a6347ca265cef153a557c1629458"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__stones__crystalroot.jpg",
+      "sha256": "8653e2c73fd6b21b60ad7dfc06e1ccac841f435f597a0e67d88c619f1eb4d68a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__stones__moonbloom.jpg",
+      "sha256": "7a66623b2e333b30c8260fd4efd3b4b4bc815c77bb9f8782b18d28e01fcba881"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__bark__stones__wildsong.jpg",
+      "sha256": "55e73f1205bb178fa56f6e718e47f4769a4a71581f36b0522b0d67d3d20866cc"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__amethyst__crystalroot.jpg",
+      "sha256": "f9a4ab8e68434b5e29789597391e9b02b0ac64a94a336dcb7c3e03e6bbccfb1e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__amethyst__moonbloom.jpg",
+      "sha256": "4030cd3147f766492d7517c500b274d0db7c5dcded827769324de20167b98094"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__amethyst__wildsong.jpg",
+      "sha256": "79d903b9ca80303be26ac7717ba4cdc2c1a8866af79153328aa7bfb4a1731899"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__flowers__crystalroot.jpg",
+      "sha256": "31eb82e104a8d2ef90d7459297124f0ed40b03489b9913ac3d8261d36c2342e6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__flowers__moonbloom.jpg",
+      "sha256": "f8173f74bc76a10642c4fdb671d00c8b3edcb33c486b172180d30b31e78337c3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__flowers__wildsong.jpg",
+      "sha256": "aa94b304010509bcdd8d68804a47051715e03333ab1b10d6f81d9888eb9e2506"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__stones__crystalroot.jpg",
+      "sha256": "43a972991992fc8b594cdc2ea576c3200a7cacf47a7dec901ff76a126d550592"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__stones__moonbloom.jpg",
+      "sha256": "f5c0c7c9ec99590f202e03494f5eba42adbc0c3fe18c725e7095a8902942d3e6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__leaf__stones__wildsong.jpg",
+      "sha256": "05e88ac9b299dd6f0e26c93305cdd4e9121ef6568cc18167e9b7121247152fef"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__amethyst__crystalroot.jpg",
+      "sha256": "ae8099ab2814ef3560598bf051e90da5bfe0ff97c7092769f20bdcbd3a0b0fac"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__amethyst__moonbloom.jpg",
+      "sha256": "9c9de498eb7a16f7ea849d8c614fef8e0051691f65c1937fb9dface7a77a2718"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__amethyst__wildsong.jpg",
+      "sha256": "4549fe6621eec43f219ba273cbc44f57ab8709fd4a5c7c054e893dcb346045be"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__flowers__crystalroot.jpg",
+      "sha256": "7dad024aa52cefd5c7ad9d906b52c12733484b72c2a6d47d743193826304d72f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__flowers__moonbloom.jpg",
+      "sha256": "7516513a2934d5aa0b4124fff5ea8e33e71e3b99726d07d8d12ae8acf0d3ae48"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__flowers__wildsong.jpg",
+      "sha256": "7a1e0c154aa8a5ce7feb9853be3233b2ef873d015fa769eb16c8633209ca99ea"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__stones__crystalroot.jpg",
+      "sha256": "b68a1b141392a77a796e3e3860a8d65a0acd794c13e9ffe43beb73c1a0ccc484"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__stones__moonbloom.jpg",
+      "sha256": "25dc743f96b1ff9edf143ef407136fe0808efb3737ca68401d7aecccd23a41c8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/combinations/soil__open__stones__wildsong.jpg",
+      "sha256": "b3309ca84386af94142f5138beec60cbf2ad6c0789608bf5162b230ed33cc8ca"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/extraction-review.jpg",
+      "sha256": "a55962479d82728d0a4d8d78466792f16cbc689f0eb804c83ad6184b728248e0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/gallery-check.json",
+      "sha256": "d5ea7e42bf092c9cedd196da51cac9f9d94dac59f3404451bcf689fafcf76320"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/godot-check.json",
+      "sha256": "97b03d39f5fb8603a917cd093f35f16a943205c734c3bb068c27cd9cd054d571"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/hero-crystalroot.jpg",
+      "sha256": "a4cfcc91a74d0d3608a8852e27e4535bb93a2d583f06d8db827d8a9d585f91c7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/hero-moonbloom.jpg",
+      "sha256": "b64944302557ac6b1f03b4b899eec4594b9404586cee5c4cefb75c7fa43e95f8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/hero-wildsong.jpg",
+      "sha256": "5b56eff51df2e3207378c73177c2a416e2b7d85101cad3a245534430ca75f516"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/index.html",
+      "sha256": "76e8d7477944eac426edf2723fc5bf44a8a7b614e08c97d01b6fac916df09e7a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/integration-manifest.json",
+      "sha256": "3595da00bed0dcab1ec918945a221e0493434ec8d708d48aa2be75dcb104f935"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__crystalroot-363.jpg",
+      "sha256": "ccaeb4290ac014d901f95240e43b8c3a240436e46346b4d99f8bb1f5092f1fd8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__crystalroot-533.jpg",
+      "sha256": "dc22151cc2993761fc052e406524052d386a1423131ce8a3161edc60fd55e2dd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__moonbloom-363.jpg",
+      "sha256": "e19ef089f49d46748cdf190f253847314598ee8ff9c29e8fd33baad64d0723c3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__moonbloom-533.jpg",
+      "sha256": "d0bca30c4a39fc962bc8726fa0e38cc0a26022ceb457749c4bec7052c7bdf96e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__wildsong-363.jpg",
+      "sha256": "5ceaea48b0c9a7b44c1c549d87b621adf69b04e1e73fa4ba92b0d3e36b224b22"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__wildsong-533.jpg",
+      "sha256": "def1ed6b8581bbdfc56461d496cd6f0664f477b8859b0eaee4bfd60b96559f9c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__crystalroot-363.jpg",
+      "sha256": "272c75c7686dfafbac5cc15cf643293ce8f468790402ab755d87eadf1c46bbf8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__crystalroot-533.jpg",
+      "sha256": "a56ffd5ec4e0ee68c8a4dd5a99b377deddfe83212ca93e5e07d67405106eb580"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__moonbloom-363.jpg",
+      "sha256": "d127e2f706df268f96be4630caf82b4de25a8c2719464b084748481b483c3fce"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__moonbloom-533.jpg",
+      "sha256": "975379a9ebe4576030394675bf703e42b42ac02235b4e2fe129dba7196ec9a5d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__wildsong-363.jpg",
+      "sha256": "ef32912e781c0ab7b0712df8712b4780badcb10d996b51f8a9d4929ac23cc771"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__flowers__wildsong-533.jpg",
+      "sha256": "03a5f50041f9183176313fd1a0bc4ce0006f19ee4c35f6556d3811ada1b957c4"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__crystalroot-363.jpg",
+      "sha256": "dbbaaa0e20d721244b2f86460c149479580b82da2fc1cdf0e771b0d5b5c4e80a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__crystalroot-533.jpg",
+      "sha256": "98bd5b7c86ea7954db9ba38a265c0c01d741354f6b85a452f01f87f7a1824cdb"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__moonbloom-363.jpg",
+      "sha256": "a9eac15db30909e76c8eabf483e6e437c6afce4c8255e491c727eaae29480b4a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__moonbloom-533.jpg",
+      "sha256": "bc3a3e96c1ad2ec006897c6f7c81d9a4b21b946c48b8a2c4ac3ae85f676b683b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__wildsong-363.jpg",
+      "sha256": "8f4edbc7c8e5e81a23b392675d0d780d29edb57339538dad7f76644fad2fc748"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__stones__wildsong-533.jpg",
+      "sha256": "0c442ad95a275fb54877f8618e9761eb50a19d72a804d1816bc01e39359cc07c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__crystalroot-363.jpg",
+      "sha256": "96fc29c696c743eb7a02a3ff1fe10a8bbbb63a9b231fffb5d8b601d06d16f270"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__crystalroot-533.jpg",
+      "sha256": "8e7e888883f0dfb9b829af9e246935793a5220e7ef9cfc5f61ad315169270328"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__moonbloom-363.jpg",
+      "sha256": "075007409e0790424d7b17750c3662a390a70fd035864e34940178d0d0423fbd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__moonbloom-533.jpg",
+      "sha256": "3e5c667be5360e86cd2a2429f4842a1c3efd0d0e35fc5830e7bc564016a6bf2c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__wildsong-363.jpg",
+      "sha256": "63d4136da89e505a51ca45c19e8ee43e694f7d466fdd68d86393c0a8391d57f8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__amethyst__wildsong-533.jpg",
+      "sha256": "ba3c192e6ac7b16bfe7b88b550e46f7aa090de9bcbdb5ca29fe7114d68104fbe"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__crystalroot-363.jpg",
+      "sha256": "0634870ec1872d21ec639279cab51c0ac1e810c3b016dfebd4934734c2bc3b41"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__crystalroot-533.jpg",
+      "sha256": "47e59eaafd305757e6ad9c06c422669bdb2a00cdc5c121fdb72c2a288a5507b7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__moonbloom-363.jpg",
+      "sha256": "be19c9518a652287c538f2e47b49105cbd0506d3a0c98de5d1db5a840d0d8a8c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__moonbloom-533.jpg",
+      "sha256": "e79f8064daa101d3f6e61434f853bef580f73230a125748fe19c8c426b420454"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__wildsong-363.jpg",
+      "sha256": "c94f06c952c8fe3bc9438d3318a054bdaeeb9bfa2cec5956ebaa1592e803512b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__flowers__wildsong-533.jpg",
+      "sha256": "310c115bd65a3e0948cd9f2797814b7d459c87025d987478911b7a1a9c31e6b8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__crystalroot-363.jpg",
+      "sha256": "8ee905f87350c03ddd34376a7942193eaec84493c95436bc4f7d01880bbe1abf"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__crystalroot-533.jpg",
+      "sha256": "5fad5bc7a8d731ec977d4e39bb9018b42abc40b42c50d403b0fbedf268ae09fa"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__moonbloom-363.jpg",
+      "sha256": "d034316581905df9d34febeabba94e921f5fb26d9d640b307180ed51700cc143"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__moonbloom-533.jpg",
+      "sha256": "41ebcd6677b9c771da2371c08b29d568a244f1b7cb15149a9a6b967ea7619483"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__wildsong-363.jpg",
+      "sha256": "bd367a31cd24640ea9ce83d89abb949b971eb9a1904ac5405378ff9140141f3f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__leaf__stones__wildsong-533.jpg",
+      "sha256": "3d5d00d9401c1d2c2239e428b4a6888a3ff152aadd40435eaec25598d1c1a28e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__crystalroot-363.jpg",
+      "sha256": "f1d6ef384697d1ed81e07cfdc14a1d2374d7309f47b81dd50d6d0833fb058ba8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__crystalroot-533.jpg",
+      "sha256": "131f6a90b46734e38a365975a8c4bf8df9bf62c7c922f9e12c558e15d9efff34"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__moonbloom-363.jpg",
+      "sha256": "e8aa654c20db00c1ed7cba0746ec8fffc2e6e710f6c8bbbb1e98368e07443c5b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__moonbloom-533.jpg",
+      "sha256": "fe27b30b0d15c37bd0d4a7272a87d092cd58d009733337c44678427762a4feeb"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__wildsong-363.jpg",
+      "sha256": "bb176a3d2e285a6ae85243eb97b26df038a31efcc267294ae93af6602ab5f3ef"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__amethyst__wildsong-533.jpg",
+      "sha256": "23356bffc4e82b7ff828b6394268733cfa2c891ee7c0172c982af43e6b3718b4"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__crystalroot-363.jpg",
+      "sha256": "dee88ebac6e6d6175900b7c7ef21f9d52a8975ec6aaa56337a383fc708820773"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__crystalroot-533.jpg",
+      "sha256": "b1e7c5cfeaf4196c45e6cff5aa2dfd7ba2aca9fe1562b031f7bb2caf95ee2019"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__moonbloom-363.jpg",
+      "sha256": "249f218004242ff2c43ca6c062a0e344a9e0b1bc4c334589e64416a9d02e9808"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__moonbloom-533.jpg",
+      "sha256": "01e589f28ba10360c70ac07af9f3796aacf8000844473ea35b9ea6fb8f2fa522"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__wildsong-363.jpg",
+      "sha256": "0a5eea47beb365e2130dd0113d240a4355e1c20d314f6efdd351ca89ebaa9776"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__flowers__wildsong-533.jpg",
+      "sha256": "ba9a1cd594b17b326629f74474e55bd6635a62844508ad3e12b238c15ced0879"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__crystalroot-363.jpg",
+      "sha256": "10b776e605a503688fd604f906cc6cca4093d8951d332fb228185cde741b71af"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__crystalroot-533.jpg",
+      "sha256": "bb2c967134b10677b2197394f86b2a7ab3f129049670ce7b8e3e2d330ead9dc9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__moonbloom-363.jpg",
+      "sha256": "e0346f81a1d0b6763daf7f920664c6f19eb9365cb823e441b8424ca9bafd7922"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__moonbloom-533.jpg",
+      "sha256": "7214bd77da7c2d92294d605fcac434a01645ded96cc6a4f9bdb86647dfe19426"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__wildsong-363.jpg",
+      "sha256": "19b8d5fce2d991bb9fc0ec85f77551e313f404d7c2db235c3328e059694012df"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/lichen__open__stones__wildsong-533.jpg",
+      "sha256": "6b9ea2ad9b7d1de51869b48d43988ebf277882cfed77c147cdb7cf614a43442f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__crystalroot-363.jpg",
+      "sha256": "2cdd840c36d998a9cedcf324134973d722893ffd73e1b0b048ff363cf9c5bf59"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__crystalroot-533.jpg",
+      "sha256": "e5ca8ef177e9c62a52cfca06bb049e21191375afce645d40fc6096557b627ec0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__moonbloom-363.jpg",
+      "sha256": "6350e6db7c0d65129ba9364657402f581a7fde5dd66d225b4fe20155684aa25f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__moonbloom-533.jpg",
+      "sha256": "9cd52909fbf101518b8191138788a96d7ee6ceca03a335ed59d5d354c2866b5c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__wildsong-363.jpg",
+      "sha256": "c50f72ede383fb77957ba1c2f846a34ac5b758c652bbb1e45be3033b807f6769"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__amethyst__wildsong-533.jpg",
+      "sha256": "a0650c3bd0ab83b3301bf6a96a049c1ba664e8fd4e7e71462942cc06ad60c281"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__crystalroot-363.jpg",
+      "sha256": "d8ad13743acfcefdd05da2c77f3d30ff32872f09dc55b38fc78e6138966bd8c7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__crystalroot-533.jpg",
+      "sha256": "1303d143be854adbfbedf49de2e92715dd905a72a560d4b4066ac98ee76f6c02"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__moonbloom-363.jpg",
+      "sha256": "469bd72d4ca7508a8d1d9d829a7d3e921717e07b41f9a96d620a6c254b1574bd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__moonbloom-533.jpg",
+      "sha256": "c74f4f0e51fdb91b5cef85542de47e069fda2960ebe57a104920c83209458031"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__wildsong-363.jpg",
+      "sha256": "9c14368077e1b0257c4666128146a17ec86449bfd5ededefdbb0718bffb7cc16"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__flowers__wildsong-533.jpg",
+      "sha256": "e139af79081a88eec15605a36d538466e68f43b1724e1a68f560ce89f4f8dc0f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__crystalroot-363.jpg",
+      "sha256": "b7f033a9421d431b78f678a79b3ca22a2e156a6ef8abcaa86a4a367c4e57c3b4"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__crystalroot-533.jpg",
+      "sha256": "b8cf8c656f071181e25d99451be81d29ed7d6d0863a5d6f207efa4f882f93063"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__moonbloom-363.jpg",
+      "sha256": "da5ab17e4c4c6e935162e406914d6165b1a5341643f8ea2067c6eb67ffc0fcf1"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__moonbloom-533.jpg",
+      "sha256": "07ffead77b25ad8f85608da447c30a603d5b51dd9764299b22f4cd766d3719f7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__wildsong-363.jpg",
+      "sha256": "ea2abc5051e6a987e99e5fa3e22b5ef161d17f1d1bd215b817d2ec2755e72447"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__bark__stones__wildsong-533.jpg",
+      "sha256": "9a6576cc0b1f2d2ee872f4660c87f51dfbde4693e54367213dfbca955f338cea"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__crystalroot-363.jpg",
+      "sha256": "74538ef44bacf250d806da428f06e136f6e1bf98ed45237138d86ddbc082c532"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__crystalroot-533.jpg",
+      "sha256": "bfedab8ca0940328277195c321d27d3d1e3cad56ff5757d6447d8deb6e61dad0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__moonbloom-363.jpg",
+      "sha256": "23138ca63a6789d76d491b0140c02fe4a66e3869a6b5eef780709dab5a614ed0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__moonbloom-533.jpg",
+      "sha256": "0de1111e7bb902381fe97f4f75144cb5107be5e019c334af299a22bd29da04c8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__wildsong-363.jpg",
+      "sha256": "6f56806e112c92f970fcc12f7257046d29d808fa04a0f7bb3594dd9e365f7979"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__amethyst__wildsong-533.jpg",
+      "sha256": "7a28b05ace913f3a54c4faf83c94b65177b9e72536894964da3640f91a202df2"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__crystalroot-363.jpg",
+      "sha256": "84dc4e81efa942cd178877ecf4e5976b5666dcf3ef4c20824f80fb1a87bc01fb"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__crystalroot-533.jpg",
+      "sha256": "4df537ad311f2d23cfab99c774f368408feea81c54456c5c9a1cbfcf286400e9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__moonbloom-363.jpg",
+      "sha256": "4e9c5c304993693976d59208df52115dfd1666d4021aa1cb53d99ea3b94866fc"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__moonbloom-533.jpg",
+      "sha256": "40c5afa7ab0eb873b8cf54ab539a30a293e6c2cd04a5d15a1c3c1e97fc9aada7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__wildsong-363.jpg",
+      "sha256": "95f5d11fefe462bc955e95f9f0a40240b9d2d1711ef292cd1d0ea9e5d5f4664e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__flowers__wildsong-533.jpg",
+      "sha256": "adda07a57c85e6c5dd7ea4124db260e7f2951f1a3f24d2f1631765de8c9ecac8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__crystalroot-363.jpg",
+      "sha256": "b84c287694d643d7a439b862309e7f61ccd166eb7a89fbd5de035a88da47d497"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__crystalroot-533.jpg",
+      "sha256": "17e4bb68bb0840a0acc6ad662f5e2821941c0fea052d0e660263d04606ab906c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__moonbloom-363.jpg",
+      "sha256": "2d4811f759a1d9060b245d79a569e8f03c565014d74eb41a6705764169bdcca1"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__moonbloom-533.jpg",
+      "sha256": "c4c860eb03352d5a73a85cb2a1c968c0e144934b8bdabdc5919a5f6637738d8d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__wildsong-363.jpg",
+      "sha256": "84015328ba3f4ab99fab48be2752559eb0601a191cc3f0f97db627c2ffa8e597"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__leaf__stones__wildsong-533.jpg",
+      "sha256": "3981ede5e4e40fea2056f6074f70ef999f120e797c6eea9f99a9b93136151cbc"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__crystalroot-363.jpg",
+      "sha256": "de6c049547da533d1aef0927897a048a64388d6ec3cea301cb23668e64b22da6"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__crystalroot-533.jpg",
+      "sha256": "e4cd6cd2b0f413ed25fcf9207ec48087f18d3cc3f1900a9928a8d77ebf29072d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__moonbloom-363.jpg",
+      "sha256": "44e4c84844f49451e51e7c6049dff152898569ea9caa2b96cd8fc6627cf8e6a3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__moonbloom-533.jpg",
+      "sha256": "e4aaab747ecf06ac2d514e0a5351588b23185f68958f2eb6b3267b1760dc0d5d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__wildsong-363.jpg",
+      "sha256": "88310f6dfe18e669b9402824e26142050d68e6877a2a0400f68ee66f8aa13c1e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__amethyst__wildsong-533.jpg",
+      "sha256": "c3ff0241b98b2826ffe4e48e92697b781074d597a19a08a9afc70828762e48a1"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__crystalroot-363.jpg",
+      "sha256": "381395593d412b3dbaeb70dcaaa03f2c6a948bb64dbb7577ed6dca986356e393"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__crystalroot-533.jpg",
+      "sha256": "df24f13fb59cc48cd4561551d62df6454bf5d5cdb8544c66e59e9b1870bee78b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__moonbloom-363.jpg",
+      "sha256": "d52fe96b7521a786da78bb10d3ff0c01e333787e7d4b1c5a6560e54a2afa8208"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__moonbloom-533.jpg",
+      "sha256": "d2678b156f1d7180fcdb24d14b9f047b256f9c7ebd1222e1fa81e079e039ffe1"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__wildsong-363.jpg",
+      "sha256": "808493a5f541ab7eb240844346d8c7756a178db5f4ca401d04bcea723fe9f50f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__flowers__wildsong-533.jpg",
+      "sha256": "bd69c33c9830cb26ca7d30938e78479b18ecc71a0673300e9820d33064309dcb"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__crystalroot-363.jpg",
+      "sha256": "f03fa48a45106632b4415c14706fd42c576905dca2b4ddd7d4128ea3bef645a2"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__crystalroot-533.jpg",
+      "sha256": "621a30cc98b63eae3e292f3f126493b81d35c110845fe1811b85e06b794871e9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__moonbloom-363.jpg",
+      "sha256": "0c12a594323d382f0d777dfc31aec46bfa3730f67f6c8c55fa8ecee1b17269b3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__moonbloom-533.jpg",
+      "sha256": "ed32fc95d295cc8244e910811c900ecd98669af6fc39e53519b4553345c16a1c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__wildsong-363.jpg",
+      "sha256": "b7203cb5f91eb73677a47e7c1495f76f0dd611c436565474c1cef3f9a6834ed3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/moss__open__stones__wildsong-533.jpg",
+      "sha256": "2d763463dbd40c035af4eb095e02bfa03b6007ba7aef67b48f2cce3cd65ed958"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__crystalroot-363.jpg",
+      "sha256": "8b46b4df1e6f1a7c691559641e74ef0bc58e807be60b907194aa7d650aea4439"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__crystalroot-533.jpg",
+      "sha256": "b81ef02792b538ba3383f98f4575ccf3abdd8abe3e5da28fd16f83f2ec72b414"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__moonbloom-363.jpg",
+      "sha256": "0d53a06c59a805cc820dfc08ab18ed01bb41f346114db4cf9c7acfd625aac8ab"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__moonbloom-533.jpg",
+      "sha256": "94c3c9c14834587fc95c893f8c38a263facc9354b599ed5aa37fd15b83d15ebb"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__wildsong-363.jpg",
+      "sha256": "a7ad1bc6186c07c1eaaab5b975b25ef053e09295bbecc41e333c24026f74ebe3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__amethyst__wildsong-533.jpg",
+      "sha256": "e465f4b2612cb22ff27735df484842ba867403e3bd95851028942ee329c84637"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__crystalroot-363.jpg",
+      "sha256": "20b08c9f6b15aea69a04128588274776f775bba60a5a617bc8f7327eed70cf69"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__crystalroot-533.jpg",
+      "sha256": "44670264bbabc3bd405d755f5672aa4c1852ec3f3985a0442375682dfb4a554c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__moonbloom-363.jpg",
+      "sha256": "3cb7975dd5ca4b47a430e6650f98b0b4dff99da3e8263b0f3606b67ea6b7a9bd"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__moonbloom-533.jpg",
+      "sha256": "9c1120c72af15b1b343d156734055b782e6b49078bfe1356ec1d9bee070ad5d7"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__wildsong-363.jpg",
+      "sha256": "4f48f5126e9d658c0e5bf59495f6e8544133dfdd4fa40689ceadbba00398831d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__flowers__wildsong-533.jpg",
+      "sha256": "6e391f56be97a86cf25cc61af16638f8194c1397277799b3e69aafc109621414"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__crystalroot-363.jpg",
+      "sha256": "4885de6d0340d1626fcc6e7223eda3dc9d3c425cd17354f24d413151e0c87a0e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__crystalroot-533.jpg",
+      "sha256": "394fcb8a2748abdbfdc8d7841cf0b251ef7f561aa827fc21244779125e730578"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__moonbloom-363.jpg",
+      "sha256": "a2ecce70344878950844171e59af75889ffc1918834833b65ceb986490a0854e"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__moonbloom-533.jpg",
+      "sha256": "0fa371191c11f4e42247d8074804d8cfb26e6c9d3fa98e6b22e80c56da5466e5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__wildsong-363.jpg",
+      "sha256": "61250231795b982e5f64a193bec5c220167394858f7a3e639cfb00d752919ec2"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__bark__stones__wildsong-533.jpg",
+      "sha256": "03d6eb52078ebfecc7a66dcc28682debadda38e6ae42099d394c62e39900f5b9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__crystalroot-363.jpg",
+      "sha256": "f3b3b5c3d7e8c5ce31c753e54b25bc2dc38c3cc3a3bc521c2d81dbeabc15763a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__crystalroot-533.jpg",
+      "sha256": "ba9ed5d6cae6bf499aa663efd863954599238a092bd5069c3a5e5b92fbbab826"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__moonbloom-363.jpg",
+      "sha256": "d7db07f1dd7e3ce3d7a5e150f3294531d21fa0c914addfa4c1cb07b0b8044a22"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__moonbloom-533.jpg",
+      "sha256": "2cfcf069b1e929fc597fbdc0e4d2aa561d2a7fa59e28ed657f30cf6645e0c774"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__wildsong-363.jpg",
+      "sha256": "282b1498964d1b43b1eb6b115331f927041e1815ef6e89c68054f9887f2ff676"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__amethyst__wildsong-533.jpg",
+      "sha256": "68cb27b08174dbec4301d0bb803413703763d2a1d98210d8478ded584797f397"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__crystalroot-363.jpg",
+      "sha256": "1740f9c0ca94edf0a37680377440335914657c1037a69f9204dee161cb4e136a"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__crystalroot-533.jpg",
+      "sha256": "7da44136b1f16e2892c82f2b413560225a6db6ff4830436c8a7ce16562ebd667"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__moonbloom-363.jpg",
+      "sha256": "1b8579c513d5958de69e2bfe6052579829129d42cf47d48378e84eb3f7445fc5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__moonbloom-533.jpg",
+      "sha256": "f4a730db19a23283f7e494e4ba2496ca87f78f50ae6c4fe3161fbb94440aaf07"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__wildsong-363.jpg",
+      "sha256": "e485bfd8997803641e283232756eec2feb90b1827130703aa061f8b43a51f384"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__flowers__wildsong-533.jpg",
+      "sha256": "df1308a37beb858b893069cdbfa71268877c6a8bdd3f2123ff70eaaf6945ea5d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__crystalroot-363.jpg",
+      "sha256": "adb9598d50b15fe562befa5767a1fbc3a7a877d4b043cb8fe8ead8cd69ac3431"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__crystalroot-533.jpg",
+      "sha256": "76c13958afe1a10d8fa1fbc59348e3e81400e514d0605d66936e47629113f1a8"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__moonbloom-363.jpg",
+      "sha256": "ecf4f3f1480bdf11afed184f050c5c871238523d631215097a08a4a7f3499b6f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__moonbloom-533.jpg",
+      "sha256": "eac086f3abb719dc3aa95a598d36e0f328000d3214bab6e136e6c33abc4e192d"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__wildsong-363.jpg",
+      "sha256": "4abb77a8215d7ecb4ee622c7a972517fa4066e17e861fcb84402d0ffc98b28d5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__leaf__stones__wildsong-533.jpg",
+      "sha256": "6137b7b2a2fb144cf3780bbcdeb508ccfdb70000e7135621b042a3a504527ae5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__crystalroot-363.jpg",
+      "sha256": "5e96bbc3fdabe23fd4aecff1e38cce569190c5a0728d87e17ddda4916d5df7c9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__crystalroot-533.jpg",
+      "sha256": "7f7139c3db7649f2bcbed740851cbdf205ee22448aaa819c5122aefb5477e468"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__moonbloom-363.jpg",
+      "sha256": "c85e6282b50ec3dc438bac6a607240d5f5d7fbd76edce86886979db7e6654174"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__moonbloom-533.jpg",
+      "sha256": "10a4da786add94daccd80f4acc80fb82e30643dcf76b0ec32dfe059b8674156b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__wildsong-363.jpg",
+      "sha256": "3a2565ebbfbc2a34c70f812f1589f57fb0f6ed8261325ec373c4f740303cd39f"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__amethyst__wildsong-533.jpg",
+      "sha256": "058b6547a27140cdf73a2f3758d8f5f2460d724fff86368751b45e9da8f43742"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__crystalroot-363.jpg",
+      "sha256": "31d116c1d0a1fc93a82db67a01c7db575c3d81206fe336bc07dafecef2b62962"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__crystalroot-533.jpg",
+      "sha256": "15295ce69f5e79a0a32fb846cd7a427c9cc88b30e2920cfaf7ebe925542adb5b"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__moonbloom-363.jpg",
+      "sha256": "2ae19a06f6de602e9f156dc68e9d9a1f81165dd6860b1664a8797ed576e131bc"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__moonbloom-533.jpg",
+      "sha256": "2517fec239abb13322e13ce51e44ae1e5b291df65bcc482676d73c7485e206a9"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__wildsong-363.jpg",
+      "sha256": "7d96aae21ad9c4c21c02f82d8b14d7f73af0aaf5c1425639a090b6955d94bbee"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__flowers__wildsong-533.jpg",
+      "sha256": "99a21388cb120a91de5a1a7f2e4abefb434b89571d9800f98fbe5855445ec943"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__crystalroot-363.jpg",
+      "sha256": "4c5025aa1759e4d9de0269c099da2e60db8703238f46c9ec2a54a6d0e905bfa0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__crystalroot-533.jpg",
+      "sha256": "a3ac354b433aeb4dcb3ce31927c12cea2cb45d02c5439190ff18d2aeff8a28a0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__moonbloom-363.jpg",
+      "sha256": "8993e225bd1f58c7874c33e0d2d180c0ed307b8b7ef3f8ef474a2749da914616"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__moonbloom-533.jpg",
+      "sha256": "2998a3facf16f326772f40d7c62a5607838808b678f9373b6f3f813a9a713dcf"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__wildsong-363.jpg",
+      "sha256": "4bf33ef59ba509518079d147afd444fa163fc9158a55e5b6e1a9827472232848"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/mobile/soil__open__stones__wildsong-533.jpg",
+      "sha256": "bc48705622d9a02354607fc7ace789098924a1400534000ca8ac292fb06eb2f5"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/reproducibility.json",
+      "sha256": "957a340f4ef41555b8f21b4c99bb558fadb0418484fcfced046c02a5eabd2ad0"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/scene-fixtures.json",
+      "sha256": "ba09ca1d343aecccc2737557b581d5f84c5027469a4edd31102231effe6fd8a3"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/snapshots.json",
+      "sha256": "9d6bbfe03b379a0e48d06d427e3532c448fa9630de25e7be8077e2f686692441"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/source-components.jpg",
+      "sha256": "b029c053ec54ac5d815c9dc4232c4f176c0003c855383bf82662a5f6ce5a5c5c"
+    },
+    {
+      "path": "technical/morel-modular-v2/preview/validation.json",
+      "sha256": "ebf68abf3909f9083cb39dfcb6ca5484edcbad6147356301eb37a1cf9fd28590"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/common.py",
+      "sha256": "1708c7c6b0fbffbd081d03724fc89f1c709a369e6eebb8e09edc6bf31c147fb7"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/gallery.py",
+      "sha256": "d46b6fef8caebf699596d30c8aa1bb77de4a0a0f5e9383b42982eebae305a48b"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/godot_check.py",
+      "sha256": "756c251c0550a410bd7bbf56279d226392d9ffafcac596cc35a427a1ccd8b551"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/intake.py",
+      "sha256": "5ba606894a69238f439fc399e4ab09102625bd81f6fc4c6a4e5f4a921d10164b"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/prepare.py",
+      "sha256": "a07e872744ead5ab2a617cf9d806da068bec2b85aaf89040c4df9b6262d0eaea"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/publish.py",
+      "sha256": "36bcef7687adca06f681388469dda34bdf521a09050c97e9b3b580c2bfdfd488"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/render.py",
+      "sha256": "09da5b495039c002b0439bdc13cc3b9a5cd014f5033267f0afed1302a489fa5a"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/reproduce.py",
+      "sha256": "232d4d9f72bb67aba24e378613d627374ab77ec754011610c3d7fceacab9cebe"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/validate.py",
+      "sha256": "e38ce527b09b6ec56a3e851960fefa102c70ce503adcb880bbbe6d064fea43b6"
+    },
+    {
+      "path": "technical/morel-modular-v2/recipes/verify.gd",
+      "sha256": "a97167111b6451b76280ba2862619dd2f24a9b22f6b2deec0c0cb1614c6fcc4a"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/README.md",
+      "sha256": "7fcde62910062d83e9f2f8f734e279e18a5643e71bdd10380541249e3974122b"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/approval.json",
+      "sha256": "d944abc9a6dbe20139cbe1f3d671d7938ce10f384de99ce874c538d65e1cc195"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/derived/crystalroot-native.png",
+      "sha256": "60670fdc6e4fdf63e0d294f824d412e1a6456c81020e707909d19915f240543c"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/derived/moonbloom-native.png",
+      "sha256": "66b90ab7e41aec0fc23c2cd9023a81960d9446c7139d72409291e0c5f432e034"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/derived/wildsong-native.png",
+      "sha256": "52999f2464fb8e4f84b3c4553bba23808433f955c35d45f924342377c282a6a5"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/inputs.json",
+      "sha256": "957738bc5a83be6b74d3e8a98aa79c08c1b76a0c7966110d82ca2ed952b3649e"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/masks/crystalroot-native-mask.png",
+      "sha256": "dfc79dfffad57c4fc0c992a8c4a43237228afebd7fe33b596b05bc42fe329ed9"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/masks/moonbloom-native-mask.png",
+      "sha256": "960272b6c41c2ecd37732b9482e8c15fd037349d9a18256edf2c159a849a3502"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/masks/wildsong-native-mask.png",
+      "sha256": "6b59a8d8cf5e477fd025ba3bf09fdde03c1f49985836b2041c2fa73359b6a0c0"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/recipe.json",
+      "sha256": "7492fef2cca0dff314f152abade13c91dff4ef848050278a6a1b0a0261964891"
+    }
+  ],
+  "approval": "Three refined outcomes approved for development;technical preparation validated;final release andactual app/GPU/Android acceptance separate. Habitat/early sources retain disclosed candidate/proof lineage.",
+  "coverage": {
+    "habitats": 27,
+    "visible_states": 6,
+    "composites": 162,
+    "runtime_textures": 27,
+    "full_mature_previews": 81,
+    "mobile_previews": 162
+  },
+  "no_originals_or_shared_branches_modified": true
+}
