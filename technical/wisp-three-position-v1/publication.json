@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-17",
+  "game_art_commit": "9dd4cbc255b06105f96aed813865cde06265c019",
+  "game_art_branch": "art/wisp-three-position-v1",
+  "central_branch": "technical/wisp-three-position-v1",
+  "exports": [
+    {
+      "id": "moonwater",
+      "central_path": "technical/wisp-three-position-v1/prepared/moonwater.png",
+      "sha256": "f6407a7040db32972971758276d2e36d32064fe4b19ec44288db638685e7109d",
+      "game_art_path": "assets/art-prepared/wisp-three-position-v1/moonwater.png",
+      "application_destination": "res://assets/tales/wisp_lanterns/moonwater.png",
+      "source": {
+        "id": "moonwater",
+        "source_revision": "4f10a59c064fbae63924e3f8a9d4e6269767c4d1",
+        "source_path": "approved/wisp/WISP-02_v1.png",
+        "sha256": "2b9fb3d9f81ccdb3c99ef3faca51a26bc1f470a97f8eb43baa6e550aa85c2386"
+      },
+      "frame": [
+        1280,
+        801
+      ],
+      "centre_at": [
+        0,
+        0
+      ],
+      "order": 0
+    },
+    {
+      "id": "lantern",
+      "central_path": "technical/wisp-three-position-v1/prepared/lantern.png",
+      "sha256": "b671e9722899d623f5be433a6a7c64e80bd22e670356e53c5af417dd6c686fa0",
+      "game_art_path": "assets/art-prepared/wisp-three-position-v1/lantern.png",
+      "application_destination": "res://assets/tales/wisp_lanterns/lantern.png",
+      "source": {
+        "id": "lantern",
+        "source_revision": "4f10a59c064fbae63924e3f8a9d4e6269767c4d1",
+        "source_path": "approved/wisp/WISP-03_v1.png",
+        "sha256": "2b2cc81564daf57d15cc9d3faaddd34fca56e2c5103e068c9330ff2dac154770"
+      },
+      "frame": [
+        79,
+        155
+      ],
+      "centre_at": [
+        601,
+        309
+      ],
+      "order": 30
+    },
+    {
+      "id": "reflection",
+      "central_path": "technical/wisp-three-position-v1/prepared/reflection.png",
+      "sha256": "cf159da03ba2bb59ef930ed35db65d3195bbfa7b33d0db1d7ea3d13a3d00412f",
+      "game_art_path": "assets/art-prepared/wisp-three-position-v1/reflection.png",
+      "application_destination": "res://assets/tales/wisp_lanterns/reflection.png",
+      "source": {
+        "central_revision": "9c1310f4b85df058e7dd8541c7eb2d11bcde137b",
+        "central_path": "review/wisp-lanterns/reflection-v2/source/generated/reflection-glow-v2.png",
+        "sha256": "637bbf25186c7948032ec3e77de89a2f925b23bb0e3b702bf75169faaba07adf",
+        "approval": "developer approved refined reflection/glow for development in this session"
+      },
+      "frame": [
+        134,
+        142
+      ],
+      "centre_at": [
+        573,
+        455
+      ],
+      "order": 10
+    },
+    {
+      "id": "glow",
+      "central_path": "technical/wisp-three-position-v1/prepared/glow.png",
+      "sha256": "5a4e03c7a3909cec612de7ecfff42c948559d430583e75c1b265e50e7cbb473d",
+      "game_art_path": "assets/art-prepared/wisp-three-position-v1/glow.png",
+      "application_destination": "res://assets/tales/wisp_lanterns/glow.png",
+      "source": {
+        "central_revision": "9c1310f4b85df058e7dd8541c7eb2d11bcde137b",
+        "central_path": "review/wisp-lanterns/reflection-v2/source/generated/reflection-glow-v2.png",
+        "sha256": "637bbf25186c7948032ec3e77de89a2f925b23bb0e3b702bf75169faaba07adf",
+        "approval": "developer approved refined reflection/glow for development in this session"
+      },
+      "frame": [
+        134,
+        52
+      ],
+      "centre_at": [
+        573,
+        437
+      ],
+      "order": 20
+    },
+    {
+      "id": "wisp_fp3",
+      "central_path": "technical/wisp-three-position-v1/prepared/wisp_fp3.png",
+      "sha256": "4767c2771973fbd2b004fb53c9a9a7cdd50c40c68b67507a2f07aead7c7033e3",
+      "game_art_path": "assets/art-prepared/wisp-three-position-v1/wisp_fp3.png",
+      "application_destination": "res://assets/familiars/poses/wisp_lantern.png",
+      "source": {
+        "id": "fp3",
+        "source_revision": "4f10a59c064fbae63924e3f8a9d4e6269767c4d1",
+        "source_path": "review/celestial/WISP-01_fp3.png",
+        "sha256": "cde54b409578166c76250c7ac844ca40e3165bdc812e7ee3ae9632f0d59e5448"
+      },
+      "frame": [
+        410,
+        512
+      ],
+      "centre_at": null,
+      "order": null
+    }
+  ],
+  "files": [
+    {
+      "path": "technical/wisp-three-position-v1/.gitattributes",
+      "sha256": "93699a1108fd9da226b06f84ee12e317f4ea4d2f18a8fd05260443fd1bf2faef"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/PUBLICATION.md",
+      "sha256": "a9945a02eba6e4df8bb9d8fc5ad8a6fe2ff137a743f96a91bf849b69f95b8d6b"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/README.md",
+      "sha256": "a9945a02eba6e4df8bb9d8fc5ad8a6fe2ff137a743f96a91bf849b69f95b8d6b"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/glow.png",
+      "sha256": "5a4e03c7a3909cec612de7ecfff42c948559d430583e75c1b265e50e7cbb473d"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/glow.png.import",
+      "sha256": "431e45ba9e8620e8725cc1fa15722bd2fd5ac5bc24b9e2d231c038639e7d0243"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/lantern.png",
+      "sha256": "b671e9722899d623f5be433a6a7c64e80bd22e670356e53c5af417dd6c686fa0"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/lantern.png.import",
+      "sha256": "43ba78bfc0541ed98d11b908cfb4e0a8f47e57c51361cbb008b68b517cdd176d"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/moonwater.png",
+      "sha256": "f6407a7040db32972971758276d2e36d32064fe4b19ec44288db638685e7109d"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/moonwater.png.import",
+      "sha256": "df1dcd944d265a8fbed304ac3b32d07d2b2484ad2f292d5408d3cb7186b76307"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/reflection.png",
+      "sha256": "cf159da03ba2bb59ef930ed35db65d3195bbfa7b33d0db1d7ea3d13a3d00412f"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/reflection.png.import",
+      "sha256": "36445e961d5935666d1c99d151e478fd8f4b46dd6ee7319d297f7d8411063119"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/wisp_fp3.png",
+      "sha256": "4767c2771973fbd2b004fb53c9a9a7cdd50c40c68b67507a2f07aead7c7033e3"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/prepared/wisp_fp3.png.import",
+      "sha256": "44eaf6bca87f5804909a476e8543633e592a823bc1dd77a51ea81feed0f01b38"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/CLAUDE_HANDOFF.md",
+      "sha256": "67710034d6d04ac2cae4380b454b3288d0183421a6ba9149c7ad1ada3511ca99"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/REPORT.md",
+      "sha256": "ebce4f96e87a328ac94850c0e30aaa4d500249c3c93aebd5ecdbf5b7f7f45aaa"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/WISP-centre.png",
+      "sha256": "9c527275640ce2b8599a2f53dbce997d48cecd31134a4c68db24fc9436da8f01"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/WISP-left.png",
+      "sha256": "183430bb9f1021036f30a3dc142fcd215342518159ea450086036ed7d2c3d63a"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/WISP-right.png",
+      "sha256": "131fff69b8e5629bd679ec6d8eb43ccadc68e313612a9cbad73b137934799a50"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/assets.json",
+      "sha256": "986348f1064dc4f154157137ce83c963b8d32337f795e1e41f51fd7a5e73b650"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/composites.json",
+      "sha256": "d03058d8de632515a5512b6452adcb6fc1adeba66407be50297e111cbacc431c"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/detail-centre.png",
+      "sha256": "d85b48deaadb3f87c616a616e83aaefb38e4ef9785084f6e703e36e7dec996e8"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/detail-left.png",
+      "sha256": "b52a3fde0a4dd504984616649630b855b277cf2ef54674f6e51ce44404b5195f"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/detail-right.png",
+      "sha256": "46bf5e23e8052ce1314e4066d8fbfc8ae96eae9e60793c3d0d1d1204af3fdc8d"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/fp3-light-dark.png",
+      "sha256": "e3e16e8a156ce121fb8de662b2337887b26bca679ca2a4e08f431e16a242ae7a"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/gallery-check.json",
+      "sha256": "57e45a271fae2a30782c50f68ad75a4019ae9a1c115bd8673e27b4b55d666ae5"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/godot-check.json",
+      "sha256": "29854371bdfede34114e9491a79d68c775f21735263bdb55a9e9e1693b561481"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/index.html",
+      "sha256": "55aa34a302b5122b56f72951afd5c421a9c36a2643f091fb6339cf8838e295c1"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/integration-manifest.json",
+      "sha256": "14c165b1bfc8ea4ca08bc1dcf42f729971797bd2df9e04a89b289c37593531cc"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-centre-363.png",
+      "sha256": "6af1da4fb467c55fbd11271b1c925b0ec3f569bee386f31e32044a13e1015eb9"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-centre-533.png",
+      "sha256": "ed595897eff5368bb64524279f86f636d1136067bbc3ee9f326adfc27bf924b4"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-left-363.png",
+      "sha256": "a7a1fd945056719623e94968cb5d3a7dc2dfbc84dc9468af27255245a5ee5db5"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-left-533.png",
+      "sha256": "6aa1762ce10210d043754ab915612abf6f04c354faf4fb935b5d03bf7fb03dd0"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-right-363.png",
+      "sha256": "3eff73d7b348ac326109ff7fe040ab8c583f43351361ad6ab6cf9cd04bd84695"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/mobile/WISP-right-533.png",
+      "sha256": "52e907b3b0ab649f5424a7540e4980980536b12de4efc9670d629e18b7502e34"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/reproducibility.json",
+      "sha256": "04b07cce426688c4175cd52c09e3200caa4b73a9dd6f1a2ae9d6fd52a8b9d212"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/scene-fixture.json",
+      "sha256": "b0393aa2872340f54fa568ec51cadeec7a4db4b494d2b4486ac5c46fd714ec4e"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/snapshots.json",
+      "sha256": "3982e88a71380e374621b1566d93a6876589ad3f1213faaefe70e7723df4b73e"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/three-positions.jpg",
+      "sha256": "cc936932a582f992d5d4627584e5dd88ae91bd8f568ff550c7e68ad1a64a2f77"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/preview/validation.json",
+      "sha256": "7ca97f6d4d29f1b14d3217f07eeb364d856654a3020cc7bc6947d8ecdb4ddabb"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/common.py",
+      "sha256": "1a694d10bafecb7dfe3104fe5ee4e38fa2d335f6eabdd66f5e89cf5f86f06069"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/gallery.py",
+      "sha256": "334ca3ceaa33b9a3be896427d877634a9baf4c2f00282a83c54b3e602ccfe49e"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/godot_check.py",
+      "sha256": "dcf1019d06c39bccf88f5045d54032daa316cd6a9841f272112b657915e3d510"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/prepare.py",
+      "sha256": "3516846da42466823b4e9690fe23f480d825bad9c8a9ae154c523341ad841301"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/publish.py",
+      "sha256": "31008551408cbb074f74f2bd4a6ef3fc9ff0ff9c1f1e52ca85b49e917fe870a4"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/render.py",
+      "sha256": "29296d638ca124ccaa21fab3bacb2880e7859367d32fda5f39e49bd6893d64ce"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/reproduce.py",
+      "sha256": "0e25d6dcebb2251ca2cfe326e20ef7d532788760cd6fa4e06bce9789a6140408"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/validate.py",
+      "sha256": "d3b13a6c5c3a19893db202602532e5ae38aca3d6f7a1c6a7c9d76c206967ab22"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/recipes/verify.gd",
+      "sha256": "7e6c06a8b3dea0f29362bd139bcc0c136a091e70b705f2d4d32056eded469e45"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/README.md",
+      "sha256": "84ef50f6fffc05ea957bb2061d14de11b9af16581f5af676bcf3b102ba37e985"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/approval.json",
+      "sha256": "a8887fbd5276ea39bf7e6e42716d77765b7094c91a1fd88bad85ed39a00777aa"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/derived/approved-combined-display.png",
+      "sha256": "235fa75a681e396d97d09c444e30e7b075a12b9dbcd57ad458d211dc21767614"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/derived/fp3-clean-native.png",
+      "sha256": "c04e517f4fb61ac84b66a4eb02c3ef9c0039f42ed3f846c914df29940fcb830b"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/inputs.json",
+      "sha256": "27500eb815a400cc739b11e7e016be01cb3edad744db6c0582259ff2054d898f"
+    },
+    {
+      "path": "technical/wisp-three-position-v1/source/masks/glow-weight.png",
+      "sha256": "b28b9e1fd3b069ab547370b9b59a6dfe40f96c8bd05e8ebb3a9e4c283f15b54e"
+    }
+  ],
+  "approval": "FP3 andrefinedreflection/glow approved fordevelopment;3position preparation authorized. Finalrelease andactual app/GPU/Android acceptance separate.",
+  "runtime_resources": 5,
+  "positions": 3,
+  "no_source_painting_or_live_application_changes": true
+}
