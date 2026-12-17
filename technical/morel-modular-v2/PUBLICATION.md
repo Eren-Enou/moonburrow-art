@@ -1,5 +1,7 @@
 # Morel modular artwork — validated technical package
 
+**Integration approval recorded — December17.** The developer has approved the registered outcomes andall27 habitat combinations for development integration. Claude may proceed now with the reviewed prepared artwork. [Approval receipt](source/integration-approval.json) · [Current handoff](preview/CLAUDE_HANDOFF.md). Runtime artwork/hashes are unchanged;final release andactual application/Android acceptance remain separate.
+
 The developer approved all3 revised outcomes for development andauthorized this preparation/publication. **27 registered textures;all27 habitats×6 growth states checked.** Actual app/GPU/Android acceptance andfinal release approval remain separate.
 
 - [Claude handoff](preview/CLAUDE_HANDOFF.md)

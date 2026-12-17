@@ -1027,7 +1027,7 @@
     },
     {
       "path": "technical/morel-modular-v2/preview/CLAUDE_HANDOFF.md",
-      "sha256": "c3fe9ed2b6ff9f7eaab446d94c9c66df6f0ee9a0e53d0c3c03d1d7d7779aa933"
+      "sha256": "bc71291f6a0453db4417a49d922f53f5f8182293ec026b185bd101d895d22192"
     },
     {
       "path": "technical/morel-modular-v2/preview/REPORT.md",
@@ -1419,7 +1419,7 @@
     },
     {
       "path": "technical/morel-modular-v2/preview/integration-manifest.json",
-      "sha256": "3595da00bed0dcab1ec918945a221e0493434ec8d708d48aa2be75dcb104f935"
+      "sha256": "828f39427874cbd0ee12f6d82c67afde7b3a08ea22610193301a9b4e6e9145ef"
     },
     {
       "path": "technical/morel-modular-v2/preview/mobile/lichen__bark__amethyst__crystalroot-363.jpg",
@@ -2172,9 +2172,13 @@
     {
       "path": "technical/morel-modular-v2/source/recipe.json",
       "sha256": "7492fef2cca0dff314f152abade13c91dff4ef848050278a6a1b0a0261964891"
+    },
+    {
+      "path": "technical/morel-modular-v2/source/integration-approval.json",
+      "sha256": "b90cbb063f4bee784091633ef52c5b78140cfdbbf05f69310879285695843b12"
     }
   ],
-  "approval": "Three refined outcomes approved for development;technical preparation validated;final release andactual app/GPU/Android acceptance separate. Habitat/early sources retain disclosed candidate/proof lineage.",
+  "approval": "Registered outcomes andall27 habitat combinations approved for development integration by the developer;no further art-review hold for the presented package. Final release andactual app/GPU/Android/save acceptance remain separate. Historical source provenance is unchanged.",
   "coverage": {
     "habitats": 27,
     "visible_states": 6,
@@ -2183,5 +2187,23 @@
     "full_mature_previews": 81,
     "mobile_previews": 162
   },
-  "no_originals_or_shared_branches_modified": true
+  "no_originals_or_shared_branches_modified": true,
+  "integration_approval": {
+    "event_id": "morel_registered_art_integration_2026_12_17",
+    "receipt": "technical/morel-modular-v2/source/integration-approval.json",
+    "sha256": "b90cbb063f4bee784091633ef52c5b78140cfdbbf05f69310879285695843b12",
+    "integration_authorized": true,
+    "final_release_approval": false
+  },
+  "approval_updates": [
+    {
+      "event_id": "morel_registered_art_integration_2026_12_17",
+      "previous_document_sha256": {
+        "technical/morel-modular-v2/preview/CLAUDE_HANDOFF.md": "c3fe9ed2b6ff9f7eaab446d94c9c66df6f0ee9a0e53d0c3c03d1d7d7779aa933",
+        "technical/morel-modular-v2/preview/integration-manifest.json": "3595da00bed0dcab1ec918945a221e0493434ec8d708d48aa2be75dcb104f935"
+      },
+      "reviewed_artwork_commit": "396b805e24f958a452464734d1283f812f697410",
+      "artwork_bytes_changed": false
+    }
+  ]
 }
